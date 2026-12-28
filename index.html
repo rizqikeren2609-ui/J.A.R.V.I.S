@@ -16,8 +16,13 @@ window.JARVIS_SHORTCUTS = {
 
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./jarvis-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="JARVIS">
+<meta name="mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#030b16">
-<title>J.A.R.V.I.S — HoloDesk V2</title>
+<title>J.A.R.V.I.S — HoloDesk V3</title>
 <meta name="description" content="Asisten suara pribadi dengan kontrol gestur, globe interaktif, dan kamera dunia.">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjYWJmZmZmIi8+PHN0b3Agb2Zmc2V0PSIuNSIgc3RvcC1jb2xvcj0iIzMwZWFmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA5OGZlZSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxnIHN0cm9rZT0idXJsKCNnKSIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+PHBhdGggZD0iTTI2IDQgNiAxNnYyMW0zIDcgMjEgMTIgMjEtMTJtMy03VjE2TDM0IDQiLz48cGF0aCBkPSJtMTIgMjAgMTgtMTAgMTggMTB2MjBsLTE4IDEwLTE4LTEweiIgc3Ryb2tlLXdpZHRoPSIxLjU1Ii8+PHBhdGggZmlsbD0idXJsKCNnKSIgc3Ryb2tlLXdpZHRoPSIxIiBkPSJtMTcgMjMgMTMgMjEgMTMtMjFoLTVsLTggMTMtNS04aDdsMy01eiIvPjwvZz48L3N2Zz4K">
 <link rel="preload" href="data:font/woff2;base64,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" as="font" type="font/woff2" crossorigin>
@@ -925,7 +930,7 @@ body:has(#note:not([hidden])) #state {
 }
 @media (max-width: 360px) {
   #clockBox {
-    display: none;
+    margin-right: 3px;
   }
   #dock button b {
     font-size: 0.69rem;
@@ -1440,7 +1445,7 @@ dialog::backdrop {
   padding: 8px 35px 8px 13px;
   max-width: 57%;
 }
-.line input {
+.line input:not([type='range']) {
   appearance: none;
   cursor: pointer;
   width: 42px;
@@ -1455,7 +1460,7 @@ dialog::backdrop {
   background: #0c708f;
   border-color: #4adffd;
 }
-.line input:before {
+.line input:not([type='range']):before {
   content: '';
   display: block;
   margin: 3px;
@@ -1992,11 +1997,698 @@ dialog:has(#matches) {
     display: none;
   }
 }
+/* HoloDesk V3 */
+:root {
+  --hue: 0deg;
+}
+body[data-theme='purple'] {
+  --hue: 69deg;
+  --aqua: #dcb3ff;
+}
+body[data-theme='gold'] {
+  --hue: -157deg;
+  --aqua: #ffd58c;
+}
+body:not([data-theme='blue']) :is(#sky, #engine, .logo, .map) {
+  filter: hue-rotate(var(--hue));
+}
+body:not([data-theme='blue']) #mic {
+  background: var(--aqua);
+}
+.ver {
+  font: 11px var(--mono);
+  letter-spacing: 0.11em;
+  margin-left: 14px;
+  border: 1px solid #437fa671;
+  border-radius: 5px;
+  padding: 3px 6px;
+  color: var(--aqua);
+}
+body.calm * {
+  animation-duration: 0.001s !important;
+  transition-duration: 0.001s !important;
+}
+#composer,
+.workspace #composer {
+  padding-left: 7px;
+  gap: 10px;
+}
+#chatOpen {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border-radius: 40px;
+  padding: 0 14px 0 13px;
+  color: #a3ecff;
+  border: 1px solid #36799f89;
+  background: linear-gradient(130deg, #104263, #0a2541);
+  position: relative;
+}
+#chatOpen b {
+  font-size: 0.93rem;
+  white-space: nowrap;
+  font-weight: 600;
+}
+#chatOpen svg {
+  width: 19px;
+}
+#chatOpen:hover,
+#chatOpen:focus-visible {
+  color: white;
+  background: #0c507d;
+}
+.linked #chatOpen:after {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 8px;
+  background: #4efbb9;
+  position: absolute;
+  right: 5px;
+  top: 2px;
+  box-shadow: 0 0 7px #3fffb9;
+}
+#note:has(.askInstead) {
+  pointer-events: auto;
+}
+.askInstead {
+  font-weight: 600;
+  color: var(--aqua);
+  margin-left: 12px;
+}
+#mirror.rear {
+  transform: none;
+}
+#handHint {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  position: absolute;
+  z-index: 18;
+  left: 50%;
+  top: calc(var(--top) + 61px);
+  transform: translateX(-50%);
+  background: #02152dec;
+  font: 0.84rem var(--mono);
+  padding: 10px 18px;
+  border: 1px solid #1f5c83;
+  border-radius: 9px;
+  overflow: hidden;
+  pointer-events: none;
+  white-space: nowrap;
+}
+#handHint:after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  background: var(--aqua);
+  width: var(--hold);
+  transition: width 0.1s;
+}
+#handHint svg {
+  color: var(--aqua);
+}
+#switchCam {
+  padding: 0 10px;
+}
+#pitchControl {
+  appearance: auto;
+  width: 44%;
+  accent-color: var(--aqua);
+  background: transparent;
+  border: 0;
+}
+#pitchControl:before {
+  display: none;
+}
+#speakerInfo {
+  font-size: 0.81rem;
+  margin: 8px 0 4px;
+  color: #9bbace;
+}
+.settingLinks {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.settingLinks button,
+.ideas button {
+  border: 1px solid #275777;
+  border-radius: 11px;
+  color: #adedff;
+  background: #0d2741;
+}
+.settingLinks button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  font-size: 0.87rem;
+  padding: 11px 4px;
+  gap: 6px;
+}
+.settingLinks button:hover,
+.ideas button:hover {
+  border-color: #8cdff4;
+  color: white;
+  background: #0e3350;
+}
+.settingLinks svg {
+  width: 17px;
+  height: 17px;
+}
+#talk {
+  width: min(592px, calc(100vw - 24px));
+  height: min(747px, 90dvh);
+  max-height: 94dvh;
+  background: radial-gradient(ellipse at 46% 41%, #0b243b 0%, #061526 59%);
+  color: #dff7ff;
+}
+#talk .box-head {
+  color: var(--aqua);
+  padding-block: 12px;
+}
+#talk .box-head h2 {
+  color: #edfbff;
+}
+#talk .box-head .icon-btn {
+  color: #aac7d9;
+}
+.connectRow,
+#privacyRow,
+#chatForm,
+#memoryCheck {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.connectRow,
+#privacyRow {
+  justify-content: space-between;
+  margin-inline: 22px;
+}
+.connectRow {
+  padding: 16px 0 10px;
+}
+#connectedText {
+  font-size: 0.91rem;
+  color: #c8dbea;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+#connectedText:before {
+  content: '';
+  background: #f8b365;
+  border-radius: 50%;
+  width: 7px;
+  height: 7px;
+  flex: none;
+}
+.linked #connectedText:before {
+  background: #38efc7;
+}
+#connectAI {
+  padding: 8px 16px;
+  color: #041d33;
+  font-weight: 650;
+  background: var(--aqua);
+  border-color: var(--aqua);
+  font-size: 0.88rem;
+}
+.linked #connectAI {
+  color: #bee1ff;
+  background: #13324d;
+  border-color: #195f8e;
+}
+#privacyRow {
+  font-size: 0.83rem;
+  color: #b4ccdd;
+  border-bottom: 1px solid #26527482;
+  padding-bottom: 14px;
+  flex-wrap: wrap;
+}
+#privacyRow label {
+  cursor: pointer;
+  display: flex;
+  gap: 7px;
+  align-items: center;
+}
+#privacyRow input {
+  margin: 0;
+  accent-color: var(--aqua);
+  width: 15px;
+  height: 15px;
+}
+#messages {
+  flex: 1;
+  min-height: 50px;
+  overflow: auto;
+  padding: 18px 21px 12px;
+  scrollbar-width: thin;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overscroll-behavior: contain;
+}
+.emptyChat {
+  margin: auto auto 4px;
+  text-align: center;
+  max-width: 395px;
+}
+.starMark {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 70px;
+  height: 70px;
+  color: var(--aqua);
+  margin: 0 auto 22px;
+  border-radius: 50%;
+  border: 1px solid #228eae99;
+  box-shadow:
+    0 0 36px #00c2ff24,
+    inset 0 0 20px #139ee858;
+}
+.starMark:before,
+.starMark:after {
+  content: '';
+  inset: -6px;
+  position: absolute;
+  border-radius: 100%;
+  border: 1.5px solid transparent;
+  border-top-color: var(--aqua);
+  border-bottom-color: #ffa24a;
+  animation: turnChat 7s linear infinite;
+}
+.starMark:after {
+  animation-direction: reverse;
+  animation-duration: 12s;
+  inset: 5px;
+  border-color: #52a4ff transparent;
+}
+@keyframes turnChat {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.starMark svg {
+  width: 30px;
+  height: 30px;
+  stroke-width: 1.6;
+}
+.emptyChat h3 {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+.emptyChat p {
+  margin: 9px auto 0;
+  color: #acc7d9;
+  line-height: 1.55;
+  font-size: 0.934rem;
+}
+.ideas {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  justify-content: center;
+  margin: 0 auto auto;
+  flex-wrap: wrap;
+}
+.ideas button {
+  padding: 9px 14px;
+  font-size: 0.84rem;
+  border-radius: 22px;
+}
+#messages article {
+  max-width: 95%;
+  border: 1px solid #245272;
+  padding: 10px 15px;
+  background: #08253c;
+  border-radius: 5px 18px 18px;
+  align-self: flex-start;
+  flex-shrink: 0;
+}
+#messages article.me {
+  border-radius: 18px 5px 18px 18px;
+  align-self: flex-end;
+  background: #102e4d;
+  color: white;
+}
+#messages article strong {
+  font: 0.735rem var(--mono);
+  text-transform: uppercase;
+  color: var(--aqua);
+  letter-spacing: 0.13em;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+#messages article strong button {
+  padding: 3px 6px;
+  display: grid;
+  place-items: center;
+}
+#messages article strong svg {
+  width: 17px;
+  height: 17px;
+}
+#messages article p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 4px 0 2px;
+  font-size: 0.965rem;
+  line-height: 1.52;
+}
+#chatStatus,
+#memoryCheck {
+  background: #162f42;
+  color: #cbeeff;
+  margin: 5px 18px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 0.82rem;
+  text-align: left;
+}
+#memoryCheck {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+#memoryCheck span {
+  margin-right: auto;
+}
+#doErase {
+  background: #4e2f2c;
+  color: #ffd0a7;
+  border-color: #9d5d32;
+}
+#chatForm {
+  margin: 8px 17px 0;
+  border: 1px solid #276994;
+  border-radius: 25px;
+  padding: 5px 6px 5px 16px;
+  align-items: flex-end;
+  background: #06121dc9;
+  gap: 6px;
+}
+#chatForm:focus-within {
+  border-color: var(--aqua);
+  box-shadow: 0 0 16px #0089ff21;
+}
+#ask {
+  border: none;
+  background: transparent;
+  color: #eafaff;
+  outline: none;
+  flex: 1;
+  min-width: 0;
+  font: inherit;
+  line-height: 1.35rem;
+  min-height: 41px;
+  padding: 10px 0;
+  resize: none;
+  scrollbar-width: thin;
+  max-height: 118px;
+}
+#ask::placeholder {
+  color: #84a8c6;
+}
+#speakQuestion.recording {
+  background: #4a292e;
+  color: #ffc7af;
+}
+#sendAI {
+  display: grid;
+  place-items: center;
+  border-radius: 24px;
+  background: var(--aqua);
+  color: #012136;
+  width: 41px;
+  height: 41px;
+}
+#sendAI svg {
+  stroke-width: 2;
+}
+.costLine {
+  color: #a3bfd1;
+  padding: 11px 20px 15px;
+  font-size: 0.76rem;
+  text-align: center;
+  line-height: 1.4;
+}
+@media (max-width: 800px) {
+  .ver {
+    display: none;
+  }
+}
+@media (max-width: 620px) {
+  #talk {
+    width: calc(100vw - 16px);
+    height: 92dvh;
+  }
+  #talk .box-head {
+    padding: 8px 12px 8px 17px;
+    gap: 7px;
+  }
+  #talk .box-head h2 {
+    font-size: 1.12rem;
+  }
+  .connectRow,
+  #privacyRow {
+    margin-inline: 14px;
+  }
+  .connectRow {
+    padding: 11px 0 9px;
+  }
+  #connectedText,
+  #connectAI {
+    font-size: 0.81rem;
+  }
+  #connectAI {
+    padding: 8px 11px;
+  }
+  #privacyRow {
+    font-size: 0.76rem;
+    gap: 9px;
+    padding-bottom: 10px;
+  }
+  #messages {
+    padding: 16px 14px 10px;
+    gap: 14px;
+  }
+  #messages article {
+    max-width: 98%;
+  }
+  #chatForm {
+    margin: 6px 10px 0;
+  }
+  .emptyChat h3 {
+    font-size: 1.15rem;
+  }
+  .emptyChat p {
+    font-size: 0.875rem;
+  }
+  .costLine {
+    font-size: 0.715rem;
+    padding: 10px 14px 15px;
+  }
+  .ideas button {
+    padding: 8px 14px;
+  }
+  #composer,
+  .workspace #composer {
+    gap: 7px;
+    padding-left: 6px;
+  }
+  #chatOpen {
+    gap: 6px;
+    padding: 0 11px;
+  }
+  #chatOpen svg {
+    width: 16px;
+  }
+  #chatOpen b {
+    font-size: 0.828rem;
+  }
+  #cmd {
+    font-size: 16px;
+  }
+  .settingLinks button {
+    flex-direction: column;
+  }
+  #handHint {
+    top: calc(var(--top) + 52px);
+  }
+}
+@media (max-width: 334px), (orientation: landscape) and (max-height: 550px) {
+  #chatOpen b {
+    display: none;
+  }
+  #chatOpen {
+    aspect-ratio: 1;
+    justify-content: center;
+    padding: 0;
+  }
+  #chatOpen svg {
+    width: 19px;
+  }
+  .deskTools .chip {
+    padding: 0 7px;
+  }
+}
+@media (max-height: 550px) {
+  #talk {
+    max-height: 98dvh;
+    height: 98dvh;
+  }
+  #talk .box-head {
+    padding-block: 4px;
+  }
+  #privacyRow {
+    padding-bottom: 5px;
+  }
+  #messages {
+    padding-block: 11px;
+  }
+  .starMark {
+    display: none;
+  }
+  .connectRow {
+    padding-block: 4px;
+  }
+  .costLine {
+    padding-block: 5px;
+  }
+  #chatForm {
+    margin-top: 4px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .starMark:before,
+  .starMark:after {
+    animation: none;
+  }
+}
+
+@media (max-width: 360px) {
+  #clock {
+    font-size: 0.76rem;
+    letter-spacing: 0.015em;
+  }
+  .tools .icon-btn {
+    width: 32px;
+  }
+  #chatOpen {
+    padding-inline: 9px;
+    gap: 5px;
+  }
+  #chatOpen b {
+    font-size: 0.785rem;
+  }
+  #chatOpen svg {
+    width: 15px;
+  }
+}
+@media (max-width: 333px) {
+  #clockBox {
+    display: none;
+  }
+  #chatOpen {
+    padding: 0;
+  }
+}
+@media (max-width: 435px) {
+  .deskTools .chip:is([data-action='flip'], [data-action='arrange']) {
+    width: 34px;
+    padding: 0;
+    justify-content: center;
+  }
+  .deskTools .chip[data-action='home'] svg {
+    display: none;
+  }
+}
+#note {
+  max-height: 32dvh;
+  overflow: auto;
+}
+#note:has(.askInstead) {
+  pointer-events: auto;
+}
 
 </style>
 </head>
 <body>
-<svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs id="icons"><symbol id="i-volume-2" viewBox="0 0 24 24">
+<svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs id="icons"><symbol id="i-messages-square" viewBox="0 0 24 24">
+  <path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+  <path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" />
+</symbol>
+<symbol id="i-orbit" viewBox="0 0 24 24">
+  <path d="M20.341 6.484A10 10 0 0 1 10.266 21.85" />
+  <path d="M3.659 17.516A10 10 0 0 1 13.74 2.152" />
+  <circle cx="12" cy="12" r="3" />
+  <circle cx="19" cy="5" r="2" />
+  <circle cx="5" cy="19" r="2" />
+</symbol>
+<symbol id="i-type" viewBox="0 0 24 24">
+  <path d="M12 4v16" />
+  <path d="M4 7V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v2" />
+  <path d="M9 20h6" />
+</symbol>
+<symbol id="i-download" viewBox="0 0 24 24">
+  <path d="M12 15V3" />
+  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+  <path d="m7 10 5 5 5-5" />
+</symbol>
+<symbol id="i-brain" viewBox="0 0 24 24">
+  <path d="M12 18V5" />
+  <path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4" />
+  <path d="M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294" />
+  <path d="M17.996 5.125a4 4 0 0 1 2.526 5.77" />
+  <path d="M18 18a4 4 0 0 0 2-7.465" />
+  <path d="M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517" />
+  <path d="M6 18a4 4 0 0 1-2-7.465" />
+  <path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" />
+</symbol>
+<symbol id="i-trash-2" viewBox="0 0 24 24">
+  <path d="M10 11v6" />
+  <path d="M14 11v6" />
+  <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6" />
+  <path d="M3 6h18" />
+  <path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+</symbol>
+<symbol id="i-notebook-pen" viewBox="0 0 24 24">
+  <path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4" />
+  <path d="M2 6h4" />
+  <path d="M2 10h4" />
+  <path d="M2 14h4" />
+  <path d="M2 18h4" />
+  <path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" />
+</symbol>
+<symbol id="i-switch-camera" viewBox="0 0 24 24">
+  <path d="M11 19H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5" />
+  <path d="M13 5h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-5" />
+  <circle cx="12" cy="12" r="3" />
+  <path d="m18 22-3-3 3-3" />
+  <path d="m6 2 3 3-3 3" />
+</symbol>
+<symbol id="i-arrow-up" viewBox="0 0 24 24">
+  <path d="m5 12 7-7 7 7" />
+  <path d="M12 19V5" />
+</symbol>
+<symbol id="i-audio-waveform" viewBox="0 0 24 24">
+  <path d="M2 13a2 2 0 0 0 2-2V7a2 2 0 0 1 4 0v13a2 2 0 0 0 4 0V4a2 2 0 0 1 4 0v13a2 2 0 0 0 4 0v-4a2 2 0 0 1 2-2" />
+</symbol>
+<symbol id="i-history" viewBox="0 0 24 24">
+  <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+  <path d="M3 3v5h5" />
+  <path d="M12 7v5l4 2" />
+</symbol>
+<symbol id="i-volume-2" viewBox="0 0 24 24">
   <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" />
   <path d="M16 9a5 5 0 0 1 0 6" />
   <path d="M19.364 18.364a9 9 0 0 0 0-12.728" />
@@ -2284,7 +2976,7 @@ dialog:has(#matches) {
     <button data-action="home" class="icon-btn logo" aria-label="Beranda JARVIS" title="Beranda"><img alt="" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjYWJmZmZmIi8+PHN0b3Agb2Zmc2V0PSIuNSIgc3RvcC1jb2xvcj0iIzMwZWFmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA5OGZlZSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxnIHN0cm9rZT0idXJsKCNnKSIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+PHBhdGggZD0iTTI2IDQgNiAxNnYyMW0zIDcgMjEgMTIgMjEtMTJtMy03VjE2TDM0IDQiLz48cGF0aCBkPSJtMTIgMjAgMTgtMTAgMTggMTB2MjBsLTE4IDEwLTE4LTEweiIgc3Ryb2tlLXdpZHRoPSIxLjU1Ii8+PHBhdGggZmlsbD0idXJsKCNnKSIgc3Ryb2tlLXdpZHRoPSIxIiBkPSJtMTcgMjMgMTMgMjEgMTMtMjFoLTVsLTggMTMtNS04aDdsMy01eiIvPjwvZz48L3N2Zz4K"></button>
     <span class="brandLine"></span>
     <span class="led" id="led"></span>
-    <span id="online">Sistem online</span>
+    <span id="online">Sistem online</span><span class="ver">V3.0</span>
   </div>
   <button id="pulse" hidden aria-label="Panel waktu"></button>
   <div class="tools">
@@ -2333,13 +3025,14 @@ dialog:has(#matches) {
 <div class="deskTools" hidden>
   <button data-action="home" class="chip"><i data-i="hexagon"></i> Beranda</button>
   <button data-action="hands" class="chip" id="handStatus"><i data-i="hand"></i><span>Gestur</span></button>
+  <button class="chip" data-action="flip" id="switchCam" aria-label="Ganti kamera" title="Ganti kamera" hidden><i data-i="switch-camera"></i></button>
   <button data-action="arrange" class="chip" title="Atur ulang posisi" aria-label="Atur ulang posisi"><i data-i="layout-grid"></i></button>
   <button data-action="clear" class="chip" title="Tutup semua panel" aria-label="Tutup semua panel"><i data-i="panels-top-left"></i><span class="clearLabel">Tutup panel</span></button>
 </div>
 <div class="controls">
   <div id="note" role="status" hidden></div>
   <form id="composer" autocomplete="off">
-    <i data-i="terminal"></i>
+    <button type="button" id="chatOpen" data-action="chat" aria-label="Chat AI" title="Buka obrolan AI"><i data-i="sparkles"></i><b>Chat AI</b></button>
     <input id="cmd" maxlength="300" type="text" spellcheck="false" placeholder="Ketik perintah atau gunakan mikrofon" aria-label="Perintah JARVIS" enterkeyhint="send">
     <button type="submit" id="submit" title="Kirim perintah" aria-label="Kirim perintah" hidden><i data-i="send-horizontal"></i></button>
     <button type="button" id="mic" data-action="voice" title="Aktifkan mikrofon" aria-label="Aktifkan mikrofon"><i data-i="mic"></i></button>
@@ -2353,6 +3046,8 @@ dialog:has(#matches) {
     <button data-action="guide"><span><i data-i="square-terminal"></i></span><b>Perintah</b></button>
   </nav>
 </div>
+<div id="handHint" hidden><i data-i="hand"></i><span></span></div>
+<dialog id="talk" aria-labelledby="talkTitle"></dialog>
 <div id="pointers" aria-hidden="true"></div>
 <dialog id="box" aria-labelledby="boxTitle">
   <div class="box-head"><i id="boxIcon"></i><h2 id="boxTitle"></h2><button class="icon-btn" data-action="closeBox" aria-label="Tutup"><i data-i="x"></i></button></div>
@@ -2362,308 +3057,6 @@ dialog:has(#matches) {
 
 <script>
 (() => {
-  // app/core.js
-  var pi = Math.PI;
-  var TAU = pi * 2;
-  var rad = pi / 180;
-  var cos = Math.cos;
-  var sin = Math.sin;
-  function rng(n = 543) {
-    return () => (n = Math.imul(n, 1664525) + 1013904223 >>> 0) / 4294967296;
-  }
-  function instrument(status) {
-    const sky = document.getElementById("stars"), c = document.getElementById("rings"), ctx = c.getContext("2d"), s = sky.getContext("2d");
-    const prefer = matchMedia("(prefers-reduced-motion:reduce)");
-    const rnd = rng(), cloud = Array.from({ length: 850 }, () => [rnd() * TAU, Math.pow(rnd(), 1.7), rnd(), rnd() - 0.5]);
-    const ticks = Array.from({ length: 240 }, () => rnd());
-    let power = 0, last = 0, hover = 0, over = false, csize = 0;
-    const core = document.getElementById("core");
-    core.onpointerenter = () => over = true;
-    core.onpointerleave = () => over = false;
-    function redraw() {
-      const { width: w, height: h } = sky.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2);
-      sky.width = w * d;
-      sky.height = h * d;
-      s.setTransform(d, 0, 0, d, 0, 0);
-      const rand = rng(35);
-      for (let i = 0; i < w * h / 1060; i++) {
-        const x = rand() * w, y = rand() * h, b = rand(), sz = b > 0.95 ? 1.08 : rand() * 0.82;
-        s.fillStyle = "rgba(110,200,255," + (b * 0.53 + 0.04) + ")";
-        s.beginPath();
-        s.arc(x, y, sz, 0, TAU);
-        s.fill();
-        if (b > 0.95) {
-          s.fillStyle = "#1475cf24";
-          s.beginPath();
-          s.arc(x, y, sz * 2.6, 0, TAU);
-          s.fill();
-        }
-      }
-      s.lineWidth = 0.75;
-      s.strokeStyle = "#529ddc42";
-      for (let x = w / 2 % 208; x < w; x += 208)
-        for (let y = h / 2 % 156; y < h; y += 156) {
-          if (y < 82 || y > h - 64) continue;
-          s.beginPath();
-          s.moveTo(x - 3.2, y);
-          s.lineTo(x + 3.2, y);
-          s.moveTo(x, y - 3.2);
-          s.lineTo(x, y + 3.2);
-          s.stroke();
-        }
-      csize = Math.max(400, Math.min(1150, Math.round(c.getBoundingClientRect().width * d)));
-      c.width = c.height = csize;
-      ctx.setTransform(csize / 600, 0, 0, csize / 600, csize / 2, csize / 2);
-    }
-    let obs = new ResizeObserver(redraw);
-    obs.observe(sky);
-    obs.observe(core);
-    redraw();
-    function glow(r, stops, x = 0, y = 0, stretch = 1) {
-      ctx.save();
-      ctx.translate(x, y);
-      ctx.scale(1, stretch);
-      const g = ctx.createRadialGradient(0, 0, 0, 0, 0, r);
-      stops.forEach(([p, v]) => g.addColorStop(p, v));
-      ctx.fillStyle = g;
-      ctx.fillRect(-r, -r, 2 * r, 2 * r);
-      ctx.restore();
-    }
-    function arc(r, a, b, color, w = 1) {
-      ctx.beginPath();
-      ctx.arc(0, 0, r, a * rad, b * rad);
-      ctx.strokeStyle = color;
-      ctx.lineWidth = w;
-      ctx.stroke();
-    }
-    function softArc(r, a, b, col, hot, w) {
-      arc(r, a, b, col + "0f", w * 8);
-      arc(r, a, b, col + "20", w * 4.6);
-      arc(r, a, b, col + "50", w * 2.2);
-      arc(r, a, b, hot, w);
-    }
-    function line(r, r2, a, col, w = 1) {
-      const X2 = cos(a * rad), Y = sin(a * rad);
-      ctx.beginPath();
-      ctx.moveTo(r * X2, r * Y);
-      ctx.lineTo(r2 * X2, r2 * Y);
-      ctx.lineWidth = w;
-      ctx.strokeStyle = col;
-      ctx.stroke();
-    }
-    function draw(now) {
-      requestAnimationFrame(draw);
-      const mode = status();
-      if (mode.hidden || document.hidden || now - last < (prefer.matches ? 120 : 1e3 / (mode.low ? 25 : 50)))
-        return;
-      last = now;
-      const t = prefer.matches ? 2 : now * 1e-3;
-      const goal = mode.sleep ? -0.6 : mode.saying ? 0.68 + 0.29 * sin(t * 14) : mode.active ? 0.27 + Math.min(0.93, mode.level * 2.4) : 0;
-      power += 0.14 * (goal - power);
-      hover += 0.08 * ((over ? 0.85 : 0) - hover);
-      const breathe = 1 + sin(t * 1.5) * 0.022 + hover * 0.045 + power * 0.116;
-      ctx.clearRect(-300, -300, 600, 600);
-      ctx.save();
-      ctx.globalAlpha = mode.sleep ? 0.58 : 1;
-      ctx.lineCap = "butt";
-      glow(280, [
-        [0, "#007dff46"],
-        [0.54, "#064ea335"],
-        [0.82, "#049dff0d"],
-        [1, "#0084ff00"]
-      ]);
-      arc(230, 0, 360, "#287fc057", 0.75);
-      arc(219, 0, 360, "#1072ad78", 0.65);
-      for (let i = 0; i < 180; i++) {
-        const major = i % 5 == 0, f = sin(t * 1.4 + i * 0.069);
-        const L = (major ? 12 : 6.3) + Math.max(0, power) * (ticks[i] * 20 + 6);
-        line(
-          211,
-          211 + L,
-          2 * i,
-          major ? "#74daff" : "rgba(52,173,241," + (0.43 + f * 0.23) + ")",
-          major ? 1.65 : 1.15
-        );
-      }
-      for (let j = 0; j < 4; j++) {
-        const deg = j * 90;
-        arc(235, deg - 13, deg + 13, "#3aa3d477", 1.2);
-        line(229, 241, deg, "#56e3ff", 1.5);
-        line(242, 249, deg, "#19beff80", 0.8);
-        for (let k = 0; k < 3; k++) arc(229, deg + 24 + k * 2, deg + 25 + k * 2, "#35cefcaf", 3);
-      }
-      ctx.save();
-      ctx.rotate(t * 0.05);
-      for (let i = 0; i < 4; i++) {
-        let a = i * 90;
-        arc(207, a + 4, a + 86, "#074574", 4);
-        softArc(207, a + 4, a + 24, "#008fff", "#56e7ff", 2.4);
-        arc(207, a + 29, a + 75, "#228bcd", 1.1);
-        arc(207, a + 78, a + 86, "#129fe2", 2.5);
-      }
-      ctx.restore();
-      arc(196, 0, 360, "#092842", 11);
-      arc(201, 0, 360, "#157dbf", 0.9);
-      for (let i = 0; i < 120; i++) arc(196, i * 3, i * 3 + 2.3, i % 15 < 11 ? "#126498" : "#104776", 6.7);
-      ctx.save();
-      ctx.rotate(-t * 0.12);
-      for (let j = 0; j < 6; j++) {
-        const a = j * 60;
-        softArc(196, a, a + 18, "#0087ff", "#25d9ff", 5.5);
-        arc(196, a + 19, a + 23, "#bcfaff", 5.5);
-        for (let i = 0; i < 4; i++) arc(196, a + 25 + i * 2.2, a + 26.2 + i * 2.2, "#0d9ce5", 5);
-      }
-      ctx.restore();
-      arc(188, 0, 360, "#2389c2", 0.7);
-      softArc(182.5, 0, 360, "#007aff", "#40d5ff", 1.7);
-      arc(177, 0, 360, "#1077b6", 1.1);
-      glow(176, [
-        [0, "#0059ad00"],
-        [0.8, "#0170a508"],
-        [0.96, "#009fe01c"],
-        [0.99, "#04beff45"],
-        [1, "#04beff00"]
-      ]);
-      for (let i = 0; i < 144; i++) {
-        const a = i * 2.5 + t * 3;
-        line(
-          169,
-          173 - (i % 6 === 0 ? -1 : 1.7),
-          a,
-          i % 6 === 0 ? "#82ebff" : "#2f97c4a3",
-          i % 6 === 0 ? 1.3 : 0.8
-        );
-      }
-      ctx.save();
-      ctx.rotate(t * 0.13);
-      for (let i = 0; i < 3; i++) {
-        const d = i * 120;
-        arc(160, d - 22, d + 20, "#4dcaed89", 0.85);
-        arc(160, d + 30, d + 73, "#3081be88", 0.85);
-        arc(160, d + 22, d + 28, "#92f7ff", 1.9);
-        for (let j = 0; j < 6; j++) line(156, 162, d + 79 + j * 2, "#20a2f777", 1.1);
-      }
-      ctx.restore();
-      ctx.save();
-      ctx.rotate(-t * 0.205 - 0.15);
-      ctx.lineCap = "round";
-      for (let j = 0; j < 3; j++) {
-        let a = j * 120 - 34;
-        arc(147, a - 7, a + 95, "#fc7c353b", 0.7);
-        softArc(146, a, a + 77, "#ff651b", "#ff853d", 3.9);
-        arc(146, a + 0.4, a + 76, "#ffcd83", 1.1);
-        arc(146, a + 80, a + 83, "#ffa255", 3.4);
-        glow(
-          15,
-          [
-            [0, "#fffbc2"],
-            [0.17, "#ff813d8a"],
-            [1, "#ff710000"]
-          ],
-          146 * cos(a * rad),
-          146 * sin(a * rad)
-        );
-      }
-      ctx.restore();
-      arc(134, 0, 360, "#0c668e90", 0.8);
-      ctx.save();
-      ctx.rotate(t * 0.074);
-      for (let i = 0; i < 72; i++) line(125, 128, i * 5, "#3d92bfc9", 1.3);
-      for (let i = 0; i < 6; i++) {
-        arc(120, 60 * i + 1, 60 * i + 36, "#38baff62", 0.75);
-        arc(119, 60 * i + 1, 60 * i + 6, "#6ddcff9a", 1.5);
-      }
-      ctx.restore();
-      ctx.globalCompositeOperation = "lighter";
-      glow(145, [
-        [0, "#47e4ff"],
-        [0.1, "#00beff"],
-        [0.25, "#0096ffb5"],
-        [0.46, "#006bef63"],
-        [0.78, "#0069ff1a"],
-        [1, "#0069ff00"]
-      ]);
-      for (const [A2, r, U2, V] of cloud) {
-        const a = A2 + t * (0.11 + U2 * 0.16), R = (49 + 83 * r) * (1 + 0.055 * sin(a * 6 + t * 1.3)) * breathe;
-        const x = R * cos(a), y = R * sin(a), m = 0.4 + U2 * 1.25;
-        ctx.fillStyle = "rgba(44,197,255," + (0.24 + 0.18 * sin(t * 2 + A2 * 17) + 0.12 * V) + ")";
-        ctx.fillRect(x, y, m, m);
-      }
-      ctx.save();
-      ctx.scale(breathe, breathe);
-      for (let j = 0; j < 27; j++) {
-        const p = j * 0.235, tm = t * 0.6, r0 = 61 + 11 * sin(p * 2 + tm * 1.3) + 3.4 * cos(p - t * 0.25);
-        ctx.beginPath();
-        for (let i = 0; i <= 150; i++) {
-          const a = TAU * i / 150, k = a + 0.16 * cos(p + tm);
-          const r = r0 + 5.2 * cos(4 * a + tm * 2.6 + p) + 3.8 * sin(7 * a - p + tm * 2) + 2.6 * sin(3 * a - t * 1.42 + 2 * p) + 4.4 * cos(2 * a - t + p * 3) + 1.4 * cos(a * 17 + p + tm * 2);
-          const x = r * cos(k), y = r * sin(k);
-          if (!i) ctx.moveTo(x, y);
-          else ctx.lineTo(x, y);
-        }
-        ctx.closePath();
-        ctx.strokeStyle = j % 6 == 0 ? "rgba(48,218,255,.47)" : "rgba(10,166,252,.20)";
-        ctx.lineWidth = j % 5 == 0 ? 1.12 : 0.74;
-        ctx.stroke();
-      }
-      for (let j = 0; j < 140; j++) {
-        const a = j * 2.57;
-        const r = 42 + 13 * ticks[j] + power * 13 * (1 + sin(a * rad * 5 + t * 8));
-        line(27, r, a, "rgba(0,135,255," + (0.14 + ticks[j] * 0.16) + ")", 0.9);
-      }
-      glow(88, [
-        [0, "#f9ffff"],
-        [0.18, "#9efeef"],
-        [0.3, "#00e5ff"],
-        [0.55, "#0084f969"],
-        [1, "#0058ff00"]
-      ]);
-      glow(29 + sin(t * 2) * 2, [
-        [0, "#ffffff"],
-        [0.53, "#ffffff"],
-        [0.9, "#22e7ff80"],
-        [1, "#15faff00"]
-      ]);
-      ctx.restore();
-      glow(
-        277,
-        [
-          [0, "#77faffc9"],
-          [0.49, "#0994ff44"],
-          [1, "#25a0ff00"]
-        ],
-        0,
-        0,
-        0.038
-      );
-      for (const x of [-183, 183]) {
-        glow(
-          27,
-          [
-            [0, "#f3feff"],
-            [0.12, "#32ccffac"],
-            [0.5, "#038fff49"],
-            [1, "#047aff00"]
-          ],
-          x,
-          0
-        );
-        glow(
-          60,
-          [
-            [0, "#e8ffffda"],
-            [1, "#00aaff00"]
-          ],
-          x,
-          0,
-          0.045
-        );
-      }
-      ctx.restore();
-    }
-    requestAnimationFrame(draw);
-  }
-
   // app/feed.js
   var youtube = (id) => ({ yt: id, source: "https://www.youtube.com/watch?v=" + id, label: "YouTube" });
   var sources = {
@@ -3016,10 +3409,15 @@ dialog:has(#matches) {
   function readHand(points, width = 1, height = 1) {
     const delta = (a, b) => Math.hypot((points[a].x - points[b].x) * width, (points[a].y - points[b].y) * height);
     const span = Math.max(1e-3, delta(5, 17));
-    const count = [8, 12, 16, 20].filter(
+    const fingers = [8, 12, 16, 20].map(
       (i) => delta(i, 0) > delta(i - 2, 0) * 1.19 && delta(i, i - 3) > span * 0.58
-    ).length;
+    );
+    const count = fingers.filter(Boolean).length;
+    const markV = count === 2 && fingers[0] && fingers[1] && delta(8, 12) > span * 0.37;
+    const fist = count === 0 && [8, 12, 16, 20].every((i) => delta(i, 0) < delta(i - 2, 0) * 0.97) && delta(4, 8) < span * 1.15;
     return {
+      markV,
+      fist,
       open: count >= 4 && delta(4, 8) > 0.6 * span,
       pinch: delta(4, 8) / span,
       x: points[8].x,
@@ -4531,6 +4929,10 @@ dialog:has(#matches) {
         alive = false;
         cancelAnimationFrame(af);
       },
+      turn(dx, dy) {
+        rot = [rot[0] - dx * 0.42, clamp(rot[1] + dy * 0.42, -87, 87)];
+        stop = performance.now() + 6200;
+      },
       look(at2) {
         rot = at2.coords.slice();
         stop = performance.now() + 5600;
@@ -4816,199 +5218,6 @@ dialog:has(#matches) {
     }
   };
 
-  // app/catalog.js
-  var sites = [
-    ["YouTube", "https://www.youtube.com/", "yt|you tube"],
-    ["YouTube Studio", "https://studio.youtube.com/", "studio youtube|yt studio"],
-    ["Google", "https://www.google.com/", "google search"],
-    ["Gmail", "https://mail.google.com/", "email|e mail|g mail"],
-    ["Google Drive", "https://drive.google.com/", "drive"],
-    ["Google Docs", "https://docs.google.com/", "docs|dokumen google"],
-    ["Google Sheets", "https://sheets.google.com/", "sheets|google sheet"],
-    ["Google Calendar", "https://calendar.google.com/", "kalender|calendar|kalender google"],
-    ["Google Maps", "https://maps.google.com/", "maps|google map"],
-    ["Google Translate", "https://translate.google.com/", "translate|penerjemah"],
-    ["GitHub", "https://github.com/", "git hub"],
-    ["ChatGPT", "https://chatgpt.com/", "chat gpt|chat g p t"],
-    ["WhatsApp Web", "https://web.whatsapp.com/", "whatsapp|wa|whats app"],
-    ["Instagram", "https://www.instagram.com/", "ig"],
-    ["TikTok", "https://www.tiktok.com/", "tik tok"],
-    ["Spotify", "https://open.spotify.com/", "spotify web"],
-    ["Canva", "https://www.canva.com/", "kanva"],
-    ["CapCut", "https://www.capcut.com/", "cap cut"],
-    ["Google AI Studio", "https://aistudio.google.com/", "ai studio"],
-    ["Google Flow", "https://labs.google/fx/tools/flow", "flow"],
-    ["Wikipedia", "https://id.wikipedia.org/", "wiki"],
-    ["Google Scholar", "https://scholar.google.com/", "scholar|google cendekia"],
-    ["Telegram", "https://web.telegram.org/", "telegram web"],
-    ["Discord", "https://discord.com/app", "discord web"]
-  ];
-  var windowsApps = [
-    ["Kalkulator", "Calculator", "calc"],
-    ["Notepad", "Notepad", "notepad"],
-    ["File Explorer", "File Explorer", "explorer"],
-    ["Paint", "Paint", "paint"],
-    ["Task Manager", "Task Manager", "taskmgr"],
-    ["Pengaturan Windows", "Windows Settings", "settings"],
-    ["Alat tangkap layar", "Snipping Tool", "snip"]
-  ];
-  var groups = [
-    [
-      "JARVIS",
-      "hexagon",
-      [
-        ["Bangun Jarvis", "Wake up Jarvis, daddy’s home", "wake"],
-        ["Siapa kamu?", "Who are you?", "identity"],
-        ["Panggil saya Jaki", "Call me Jaki", "callMe"],
-        ["Siapa nama saya?", "What is my name?", "myName"],
-        ["Ringkasan hari ini", "Daily briefing", "briefing"],
-        ["Tampilkan perintah", "Show commands", "guide"],
-        ["Buka pintasan", "My shortcuts", "custom"],
-        ["Buka pengaturan", "Open settings", "settings"],
-        ["Terima kasih", "Thank you", "thanks"],
-        ["Mode siaga", "Go to sleep", "sleep"],
-        ["Kembali ke beranda", "Go home", "home"]
-      ]
-    ],
-    [
-      "HoloDesk",
-      "scan-face",
-      [
-        ["Aktifkan HoloDesk", "Activate HoloDesk", "desk"],
-        ["Matikan webcam", "Turn off webcam", "desk"],
-        ["Aktifkan gestur", "Enable gestures", "hands"],
-        ["Matikan gestur", "Disable gestures", "hands"],
-        ["Buka globe", "Show me the globe", "globe"],
-        ["Arahkan globe ke Tokyo", "Focus globe on Tokyo", "globe"],
-        ["Tutup globe", "Close globe", "globe"],
-        ["Buka kamera dunia", "Open world cameras", "cameras"],
-        ["Buka kamera Istanbul", "Show me a camera in Istanbul", "feeds"],
-        ["Buka kamera Helsinki dan Tokyo", "Open Helsinki and Tokyo", "feeds"],
-        ["Buka semua kamera", "Open all cameras", "feeds"],
-        ["Kamera acak", "Random camera", "feeds"],
-        ["Tutup kamera Tokyo", "Close Tokyo camera", "remove"],
-        ["Perbesar panel", "Maximize panel", "expand"],
-        ["Kecilkan panel", "Restore panel", "restore"],
-        ["Rapikan panel", "Arrange panels", "arrange"],
-        ["Tutup panel terakhir", "Close last panel", "closeLast"],
-        ["Tutup semua panel", "Close all panels", "clear"],
-        ["Matikan semua sensor", "Turn off all sensors", "disconnect"]
-      ]
-    ],
-    [
-      "Suara",
-      "audio-lines",
-      [
-        ["Aktifkan mikrofon", "Start listening", "voice"],
-        ["Matikan mikrofon", "Stop listening", "voice"],
-        ["Aktifkan tepuk", "Enable claps", "clap"],
-        ["Matikan tepuk", "Disable claps", "clap"],
-        ["Matikan suara", "Mute", "audio"],
-        ["Nyalakan suara", "Unmute", "audio"],
-        ["Volume suara 60 persen", "Voice volume 60 percent", "volume"],
-        ["Bicara lebih cepat", "Speak faster", "speed"],
-        ["Bicara lebih pelan", "Speak slower", "speed"],
-        ["Kecepatan normal", "Normal speed", "speed"],
-        ["Pakai bahasa Inggris", "Switch to English", "lang"],
-        ["Pakai bahasa Indonesia", "Switch to Indonesian", "lang"],
-        ["Ulangi jawaban", "Repeat your answer", "repeat"],
-        ["Katakan selamat datang", "Say welcome home", "say"]
-      ]
-    ],
-    [
-      "Waktu",
-      "clock-3",
-      [
-        ["Jam berapa sekarang?", "What time is it?", "time"],
-        ["Jam berapa di Kairo?", "What time is it in Cairo?", "time"],
-        ["Tanggal berapa hari ini?", "What is the date today?", "date"],
-        ["Besok hari apa?", "What day is tomorrow?", "tomorrow"],
-        ["Buka jam dunia", "Show world clocks", "clocks"],
-        ["Pasang timer 5 menit", "Set a timer for five minutes", "timerStart"],
-        ["Mulai fokus 25 menit", "Start focus for 25 minutes", "timerStart"],
-        ["Jeda timer", "Pause timer", "timerPause"],
-        ["Lanjutkan timer", "Resume timer", "timerResume"],
-        ["Sisa timer", "Time left on timer", "timerLeft"],
-        ["Batalkan timer", "Cancel timer", "timerCancel"],
-        ["Ingatkan saya minum air dalam 10 menit", "Remind me to drink water in ten minutes", "remind"],
-        ["Pasang alarm jam 07:30", "Set alarm for 7:30 am", "alarm"],
-        ["Lihat pengingat", "Show reminders", "alarms"],
-        ["Batalkan pengingat 1", "Cancel reminder 1", "cancelReminder"],
-        ["Mulai stopwatch", "Start stopwatch", "watchStart"],
-        ["Jeda stopwatch", "Pause stopwatch", "watchPause"],
-        ["Lanjutkan stopwatch", "Resume stopwatch", "watchStart"],
-        ["Cek stopwatch", "Show stopwatch", "watchRead"],
-        ["Reset stopwatch", "Reset stopwatch", "watchReset"]
-      ]
-    ],
-    [
-      "Catatan",
-      "square-terminal",
-      [
-        ["Catat ide video tentang sejarah Mesir", "Take a note about ancient Egypt", "noteAdd"],
-        ["Buka catatan", "Show notes", "notes"],
-        ["Baca catatan terakhir", "Read last note", "noteRead"],
-        ["Hapus catatan 1", "Delete note 1", "noteDelete"],
-        ["Tambah tugas edit video", "Add task edit video", "taskAdd"],
-        ["Buka daftar tugas", "Show tasks", "tasks"],
-        ["Selesaikan tugas 1", "Complete task one", "taskDone"],
-        ["Buka kembali tugas 1", "Reopen task 1", "taskReopen"],
-        ["Hapus tugas 1", "Delete task 1", "taskDelete"]
-      ]
-    ],
-    [
-      "Hitung",
-      "gauge",
-      [
-        ["Hitung 125 kali 8", "Calculate 125 times 8", "math"],
-        ["Berapa 15 persen dari 250?", "What is 15 percent of 250?", "math"],
-        ["Hitung (12 + 8) / 4", "Calculate (12 + 8) / 4", "math"],
-        ["Akar dari 144", "Square root of 144", "math"],
-        ["Ubah 5 km ke meter", "Convert 5 km to meters", "convert"],
-        ["Konversi 2 kg ke gram", "Convert 2 kg to grams", "convert"],
-        ["Ubah 30 Celsius ke Fahrenheit", "Convert 30 Celsius to Fahrenheit", "convert"],
-        ["Ubah 90 menit ke jam", "Convert 90 minutes to hours", "convert"],
-        ["Pilih angka 1 sampai 100", "Pick a number from 1 to 100", "number"],
-        ["Lempar koin", "Flip a coin", "coin"],
-        ["Lempar dadu", "Roll a die", "dice"]
-      ]
-    ],
-    [
-      "Pencarian",
-      "globe",
-      [
-        ["Cari di Google sejarah Mesir", "Search Google for Egyptian history", "search"],
-        ["Cari tutorial kamera di YouTube", "Search YouTube for camera tutorials", "search"],
-        ["Cari di GitHub voice assistant", "Search GitHub for voice assistant", "search"],
-        ["Cari di Wikipedia piramida", "Search Wikipedia for pyramids", "search"],
-        ["Cari di Scholar ekspor vanili", "Search Scholar for vanilla export", "search"],
-        ["Cari di Maps Monas", "Search Maps for Monas", "search"],
-        ["Cari gambar galaksi", "Search images for galaxies", "search"],
-        ["Cek cuaca Jakarta", "Check weather in Jakarta", "weather"],
-        ["Terjemahkan ke Inggris selamat pagi", "Translate good morning to Indonesian", "translate"]
-      ]
-    ],
-    ["Situs", "external-link", sites.map(([name]) => ["Buka " + name, "Open " + name, "link"])],
-    [
-      "Sistem",
-      "activity",
-      [
-        ["Periksa sistem", "System status", "system"],
-        ["Tutup monitor sistem", "Close system monitor", "system"],
-        ["Cek baterai", "Check battery", "battery"],
-        ["Cek koneksi", "Check connection", "network"],
-        ["Resolusi layar", "Screen resolution", "screen"],
-        ["Durasi sesi", "Session duration", "uptime"],
-        ["Layar penuh", "Full screen", "fullscreen"],
-        ["Keluar layar penuh", "Exit full screen", "fullscreen"],
-        ["Aktifkan hemat daya", "Enable power saving", "energy"],
-        ["Matikan hemat daya", "Disable power saving", "energy"]
-      ]
-    ],
-    ["Windows", "monitor", windowsApps.map(([id, en]) => ["Buka " + id, "Open " + en, "app"])]
-  ];
-  var commands = (native2) => groups.filter(([name]) => native2 || name !== "Windows");
-
   // app/numbers.js
   var atoms = /* @__PURE__ */ new Map();
   for (const series of [
@@ -5209,6 +5418,363 @@ dialog:has(#matches) {
     return new Intl.NumberFormat(loc, { maximumSignificantDigits: 13 }).format(n);
   }
 
+  // app/extra.js
+  var additionalSites = [
+    ["Grok", "https://grok.com/", "grok ai"],
+    ["Gemini", "https://gemini.google.com/", "gemini ai"],
+    ["Google Keep", "https://keep.google.com/", "keep"],
+    ["Google Photos", "https://photos.google.com/", "google foto|google foto saya"],
+    ["Google Meet", "https://meet.google.com/", "meet"],
+    ["YouTube Music", "https://music.youtube.com/", "yt music"],
+    ["Notion", "https://www.notion.so/", "notion web"],
+    ["Figma", "https://www.figma.com/", "fig ma|figma web"],
+    ["Pinterest", "https://www.pinterest.com/", "pinteres"],
+    ["Facebook", "https://www.facebook.com/", "fb"],
+    ["LinkedIn", "https://www.linkedin.com/", "linked in"],
+    ["Google Earth", "https://earth.google.com/web/", "earth google"],
+    ["Google Classroom", "https://classroom.google.com/", "classroom"],
+    ["KBBI", "https://kbbi.kemdikbud.go.id/", "kamus bahasa indonesia"],
+    ["Google Trends", "https://trends.google.com/trends/", "trends"],
+    ["Google Colab", "https://colab.research.google.com/", "colab"]
+  ];
+  var extraGroups = [
+    [
+      "Obrolan",
+      "messages-square",
+      [
+        ["Buka obrolan AI", "Open AI chat", "chat"],
+        ["Tanya AI kenapa langit biru", "Ask AI why is the sky blue", "ask"],
+        ["Buka riwayat obrolan", "Show chat history", "chat"],
+        ["Hapus riwayat obrolan", "Clear chat history", "chatClear"],
+        ["Sambungkan AI", "Connect AI", "chat"],
+        ["Putuskan AI", "Disconnect AI", "chatOff"],
+        ["Baca jawaban AI terakhir", "Read last AI reply", "chatRead"],
+        ["Berhenti bicara", "Stop speaking", "quiet"],
+        ["Tes suara British", "Test British voice", "british"],
+        ["Pilih suara", "Choose voice", "settings"]
+      ]
+    ],
+    [
+      "Produktivitas",
+      "notebook-pen",
+      [
+        ["Tugas yang belum selesai", "List pending tasks", "pending"],
+        ["Tugas yang sudah selesai", "List completed tasks", "completed"],
+        ["Berapa sisa tugas", "How many tasks are left", "taskCount"],
+        ["Bacakan tugas pertama", "Read first pending task", "firstTask"],
+        ["Cari catatan tentang video", "Find notes about video", "findNote"],
+        ["Cari tugas edit", "Find tasks edit", "findTask"],
+        ["Berapa jumlah catatan", "How many notes", "noteCount"],
+        ["Unduh catatan", "Export my notes", "exportNotes"],
+        ["Ingat bahwa warna favorit saya biru", "Remember that I like blue", "memAdd"],
+        ["Apa yang kamu ingat", "What do you remember", "memList"],
+        ["Lupakan ingatan 1", "Forget memory 1", "memDelete"],
+        ["Mulai sesi belajar", "Start study session", "timerStart"],
+        ["Istirahat singkat", "Short break", "timerStart"],
+        ["Istirahat panjang", "Long break", "timerStart"],
+        ["Tambah timer 5 menit", "Add 5 minutes to timer", "timerExtend"],
+        ["Jam berapa 45 menit lagi", "What time in 45 minutes", "later"],
+        ["Tanggal 7 hari lagi", "Date in 7 days", "nextDay"],
+        ["Kemarin hari apa", "What day was yesterday", "yesterday"]
+      ]
+    ],
+    [
+      "Teks",
+      "type",
+      [
+        ["Hitung kata aku mau belajar", "Count words I want to study", "words"],
+        ["Hitung karakter Jarvis", "Count characters hello", "chars"],
+        ["Huruf besar selamat pagi", "Uppercase good morning", "upper"],
+        ["Huruf kecil JARVIS V3", "Lowercase JARVIS V3", "lower"],
+        ["Pilih antara belajar atau ngedit", "Choose between reading or editing", "choose"],
+        ["Eja Indonesia", "Spell hello", "spell"]
+      ]
+    ],
+    [
+      "Tampilan",
+      "orbit",
+      [
+        ["Tema biru", "Blue theme", "theme"],
+        ["Tema ungu", "Purple theme", "theme"],
+        ["Tema emas", "Gold theme", "theme"],
+        ["Mode tenang", "Calm mode", "motion"],
+        ["Mode dinamis", "Dynamic mode", "motion"],
+        ["Panduan gestur", "Gesture guide", "gesturesHelp"],
+        ["Panduan instalasi", "Install app", "install"],
+        ["Versi berapa", "Version info", "version"],
+        ["Ganti kamera depan belakang", "Switch camera", "cameraFlip"],
+        ["Layar berikutnya", "Next panel", "cycle"]
+      ]
+    ]
+  ];
+  function extraIntent(raw, s) {
+    const patterns = [
+      [
+        /^(?:buka obrolan(?: ai)?|buka chat(?: ai)?|ngobrol(?: dengan (?:ai|jarvis))?|sambungkan ai|buka riwayat (?:chat|obrolan)|open (?:ai )?chat|show chat history|connect ai)$/i,
+        "chat"
+      ],
+      [/^(?:hapus riwayat (?:chat|obrolan)|clear chat history)$/i, "chatClear"],
+      [/^(?:tanya(?:kan)? (?:ai|a i|ei ai)|ask (?:ai|a i)|obrolkan|chat ai)[:, ]+(.+)/i, "ask"],
+      [/^(?:putuskan ai|disconnect ai)$/i, "chatOff"],
+      [/^(?:baca(?:kan)? jawaban ai terakhir|read last ai reply)$/i, "chatRead"],
+      [/^(?:berhenti bicara|diam dulu|stop speaking|be quiet)$/i, "quiet"],
+      [/^(?:tes suara (?:british|inggris)|test british voice)$/i, "british"],
+      [/^(?:pilih suara|choose voice)$/i, "settings"],
+      [/^(?:lihat tugas hari ini|tugas (?:yang )?belum selesai|list pending tasks)$/i, "pending"],
+      [/^(?:tugas (?:yang )?(?:sudah )?selesai|list completed tasks)$/i, "completed"],
+      [
+        /^(?:berapa (?:sisa|jumlah) tugas|tugas saya tinggal berapa|how many tasks are left)$/i,
+        "taskCount"
+      ],
+      [/^(?:baca(?:kan)? tugas pertama|read first pending task)$/i, "firstTask"],
+      [/^(?:cari catatan(?: tentang)?|find notes?(?: about)?) (.+)$/i, "findNote"],
+      [/^(?:cari tugas|find tasks?) (.+)$/i, "findTask"],
+      [/^(?:berapa jumlah catatan|how many notes)$/i, "noteCount"],
+      [/^(?:unduh catatan|ekspor catatan|export my notes)$/i, "exportNotes"],
+      [/^(?:ingat(?:lah)? bahwa|simpan ingatan|remember that) (.+)$/i, "memAdd"],
+      [/^(?:apa yang kamu ingat|lihat ingatan|buka ingatan|what do you remember)$/i, "memList"],
+      [/^(?:kemarin hari apa|what day was yesterday)$/i, "yesterday"],
+      [/^(?:hitung (?:jumlah )?kata|count words)[: ]+(.+)$/i, "words"],
+      [/^(?:hitung (?:jumlah )?karakter|count characters)[: ]+(.+)$/i, "chars"],
+      [/^(?:huruf besar|uppercase)[: ]+(.+)$/i, "upper"],
+      [/^(?:huruf kecil|lowercase)[: ]+(.+)$/i, "lower"],
+      [/^(?:eja|spell)[: ]+(.+)$/i, "spell"],
+      [/^(?:panduan gestur|cara pakai gestur|gesture guide)$/i, "gesturesHelp"],
+      [/^(?:panduan instalasi|instal aplikasi|pasang aplikasi|install app)$/i, "install"],
+      [/^(?:versi berapa|version info)$/i, "version"],
+      [/^(?:ganti kamera(?: depan belakang)?|balik kamera|switch camera)$/i, "cameraFlip"],
+      [/^(?:layar berikutnya|panel berikutnya|next panel)$/i, "cycle"]
+    ];
+    for (const [regex, op] of patterns) {
+      const m2 = raw.match(regex);
+      if (m2) return [op, m2[1]];
+    }
+    if (/^(?:tema biru|blue theme)$/.test(s)) return ["theme", "blue"];
+    if (/^(?:tema ungu|purple theme)$/.test(s)) return ["theme", "purple"];
+    if (/^(?:tema emas|gold theme)$/.test(s)) return ["theme", "gold"];
+    if (/^(?:mode tenang|calm mode|mode dinamis|dynamic mode)$/.test(s))
+      return ["motion", /tenang|calm/.test(s)];
+    if (/^(?:mulai sesi belajar|start study session|istirahat singkat|short break|istirahat panjang|long break)$/.test(
+      s
+    ))
+      return ["timerStart", (/singkat|short/.test(s) ? 5 : /panjang|long/.test(s) ? 15 : 25) * 6e4];
+    let m;
+    if (m = raw.match(/^(?:pilih antara|choose between) (.+)$/i)) {
+      const options = m[1].split(/\s+(?:atau|or)\s+/i).filter(Boolean);
+      return options.length > 1 ? ["choose", options] : ["syntax", "Pilih antara A atau B"];
+    }
+    const numeric = numbers(s);
+    if (m = numeric.match(/^(?:lupakan ingatan|forget memory) (\d+)$/)) return ["memDelete", +m[1]];
+    if (m = numeric.match(/^(?:tanggal (\d+) hari lagi|date in (\d+) days?)$/)) {
+      const n = Number(m[1] || m[2]);
+      return n <= 36500 ? ["nextDay", n] : ["syntax", "Tanggal 7 hari lagi"];
+    }
+    if (m = s.match(/^(?:jam berapa (.+) lagi|what time in (.+))$/)) {
+      const n = seconds(m[1] || m[2]);
+      return n ? ["later", n * 1e3] : ["syntax", "Jam berapa 30 menit lagi"];
+    }
+    if (m = s.match(/^(?:tambah(?:kan)? timer (.+)|add (.+) to timer)$/)) {
+      const n = seconds(m[1] || m[2]);
+      return n ? ["timerExtend", n * 1e3] : ["syntax", "Tambah timer 5 menit"];
+    }
+    return null;
+  }
+
+  // app/catalog.js
+  var sites = [
+    ...additionalSites,
+    ["YouTube", "https://www.youtube.com/", "yt|you tube"],
+    ["YouTube Studio", "https://studio.youtube.com/", "studio youtube|yt studio"],
+    ["Google", "https://www.google.com/", "google search"],
+    ["Gmail", "https://mail.google.com/", "email|e mail|g mail"],
+    ["Google Drive", "https://drive.google.com/", "drive"],
+    ["Google Docs", "https://docs.google.com/", "docs|dokumen google"],
+    ["Google Sheets", "https://sheets.google.com/", "sheets|google sheet"],
+    ["Google Calendar", "https://calendar.google.com/", "kalender|calendar|kalender google"],
+    ["Google Maps", "https://maps.google.com/", "maps|google map"],
+    ["Google Translate", "https://translate.google.com/", "translate|penerjemah"],
+    ["GitHub", "https://github.com/", "git hub"],
+    ["ChatGPT", "https://chatgpt.com/", "chat gpt|chat g p t"],
+    ["WhatsApp Web", "https://web.whatsapp.com/", "whatsapp|wa|whats app"],
+    ["Instagram", "https://www.instagram.com/", "ig"],
+    ["TikTok", "https://www.tiktok.com/", "tik tok"],
+    ["Spotify", "https://open.spotify.com/", "spotify web"],
+    ["Canva", "https://www.canva.com/", "kanva"],
+    ["CapCut", "https://www.capcut.com/", "cap cut"],
+    ["Google AI Studio", "https://aistudio.google.com/", "ai studio"],
+    ["Google Flow", "https://labs.google/fx/tools/flow", "flow"],
+    ["Wikipedia", "https://id.wikipedia.org/", "wiki"],
+    ["Google Scholar", "https://scholar.google.com/", "scholar|google cendekia"],
+    ["Telegram", "https://web.telegram.org/", "telegram web"],
+    ["Discord", "https://discord.com/app", "discord web"]
+  ];
+  var windowsApps = [
+    ["Kalkulator", "Calculator", "calc"],
+    ["Notepad", "Notepad", "notepad"],
+    ["File Explorer", "File Explorer", "explorer"],
+    ["Paint", "Paint", "paint"],
+    ["Task Manager", "Task Manager", "taskmgr"],
+    ["Pengaturan Windows", "Windows Settings", "settings"],
+    ["Alat tangkap layar", "Snipping Tool", "snip"]
+  ];
+  var groups = [
+    ...extraGroups,
+    [
+      "JARVIS",
+      "hexagon",
+      [
+        ["Bangun Jarvis", "Wake up Jarvis, daddy’s home", "wake"],
+        ["Siapa kamu?", "Who are you?", "identity"],
+        ["Panggil saya Jaki", "Call me Jaki", "callMe"],
+        ["Siapa nama saya?", "What is my name?", "myName"],
+        ["Ringkasan hari ini", "Daily briefing", "briefing"],
+        ["Tampilkan perintah", "Show commands", "guide"],
+        ["Buka pintasan", "My shortcuts", "custom"],
+        ["Buka pengaturan", "Open settings", "settings"],
+        ["Terima kasih", "Thank you", "thanks"],
+        ["Mode siaga", "Go to sleep", "sleep"],
+        ["Kembali ke beranda", "Go home", "home"]
+      ]
+    ],
+    [
+      "HoloDesk",
+      "scan-face",
+      [
+        ["Aktifkan HoloDesk", "Activate HoloDesk", "desk"],
+        ["Matikan webcam", "Turn off webcam", "desk"],
+        ["Aktifkan gestur", "Enable gestures", "hands"],
+        ["Matikan gestur", "Disable gestures", "hands"],
+        ["Buka globe", "Show me the globe", "globe"],
+        ["Arahkan globe ke Tokyo", "Focus globe on Tokyo", "globe"],
+        ["Tutup globe", "Close globe", "globe"],
+        ["Buka kamera dunia", "Open world cameras", "cameras"],
+        ["Buka kamera Istanbul", "Show me a camera in Istanbul", "feeds"],
+        ["Buka kamera Helsinki dan Tokyo", "Open Helsinki and Tokyo", "feeds"],
+        ["Buka semua kamera", "Open all cameras", "feeds"],
+        ["Kamera acak", "Random camera", "feeds"],
+        ["Tutup kamera Tokyo", "Close Tokyo camera", "remove"],
+        ["Perbesar panel", "Maximize panel", "expand"],
+        ["Kecilkan panel", "Restore panel", "restore"],
+        ["Rapikan panel", "Arrange panels", "arrange"],
+        ["Tutup panel terakhir", "Close last panel", "closeLast"],
+        ["Tutup semua panel", "Close all panels", "clear"],
+        ["Matikan semua sensor", "Turn off all sensors", "disconnect"]
+      ]
+    ],
+    [
+      "Suara",
+      "audio-lines",
+      [
+        ["Aktifkan mikrofon", "Start listening", "voice"],
+        ["Matikan mikrofon", "Stop listening", "voice"],
+        ["Aktifkan tepuk", "Enable claps", "clap"],
+        ["Matikan tepuk", "Disable claps", "clap"],
+        ["Matikan suara", "Mute", "audio"],
+        ["Nyalakan suara", "Unmute", "audio"],
+        ["Volume suara 60 persen", "Voice volume 60 percent", "volume"],
+        ["Bicara lebih cepat", "Speak faster", "speed"],
+        ["Bicara lebih pelan", "Speak slower", "speed"],
+        ["Kecepatan normal", "Normal speed", "speed"],
+        ["Pakai bahasa Inggris", "Switch to English", "lang"],
+        ["Pakai bahasa Indonesia", "Switch to Indonesian", "lang"],
+        ["Ulangi jawaban", "Repeat your answer", "repeat"],
+        ["Katakan selamat datang", "Say welcome home", "say"]
+      ]
+    ],
+    [
+      "Waktu",
+      "clock-3",
+      [
+        ["Jam berapa sekarang?", "What time is it?", "time"],
+        ["Jam berapa di Kairo?", "What time is it in Cairo?", "time"],
+        ["Tanggal berapa hari ini?", "What is the date today?", "date"],
+        ["Besok hari apa?", "What day is tomorrow?", "tomorrow"],
+        ["Buka jam dunia", "Show world clocks", "clocks"],
+        ["Pasang timer 5 menit", "Set a timer for five minutes", "timerStart"],
+        ["Mulai fokus 25 menit", "Start focus for 25 minutes", "timerStart"],
+        ["Jeda timer", "Pause timer", "timerPause"],
+        ["Lanjutkan timer", "Resume timer", "timerResume"],
+        ["Sisa timer", "Time left on timer", "timerLeft"],
+        ["Batalkan timer", "Cancel timer", "timerCancel"],
+        ["Ingatkan saya minum air dalam 10 menit", "Remind me to drink water in ten minutes", "remind"],
+        ["Pasang alarm jam 07:30", "Set alarm for 7:30 am", "alarm"],
+        ["Lihat pengingat", "Show reminders", "alarms"],
+        ["Batalkan pengingat 1", "Cancel reminder 1", "cancelReminder"],
+        ["Mulai stopwatch", "Start stopwatch", "watchStart"],
+        ["Jeda stopwatch", "Pause stopwatch", "watchPause"],
+        ["Lanjutkan stopwatch", "Resume stopwatch", "watchStart"],
+        ["Cek stopwatch", "Show stopwatch", "watchRead"],
+        ["Reset stopwatch", "Reset stopwatch", "watchReset"]
+      ]
+    ],
+    [
+      "Catatan",
+      "square-terminal",
+      [
+        ["Catat ide video tentang sejarah Mesir", "Take a note about ancient Egypt", "noteAdd"],
+        ["Buka catatan", "Show notes", "notes"],
+        ["Baca catatan terakhir", "Read last note", "noteRead"],
+        ["Hapus catatan 1", "Delete note 1", "noteDelete"],
+        ["Tambah tugas edit video", "Add task edit video", "taskAdd"],
+        ["Buka daftar tugas", "Show tasks", "tasks"],
+        ["Selesaikan tugas 1", "Complete task one", "taskDone"],
+        ["Buka kembali tugas 1", "Reopen task 1", "taskReopen"],
+        ["Hapus tugas 1", "Delete task 1", "taskDelete"]
+      ]
+    ],
+    [
+      "Hitung",
+      "gauge",
+      [
+        ["Hitung 125 kali 8", "Calculate 125 times 8", "math"],
+        ["Berapa 15 persen dari 250?", "What is 15 percent of 250?", "math"],
+        ["Hitung (12 + 8) / 4", "Calculate (12 + 8) / 4", "math"],
+        ["Akar dari 144", "Square root of 144", "math"],
+        ["Ubah 5 km ke meter", "Convert 5 km to meters", "convert"],
+        ["Konversi 2 kg ke gram", "Convert 2 kg to grams", "convert"],
+        ["Ubah 30 Celsius ke Fahrenheit", "Convert 30 Celsius to Fahrenheit", "convert"],
+        ["Ubah 90 menit ke jam", "Convert 90 minutes to hours", "convert"],
+        ["Pilih angka 1 sampai 100", "Pick a number from 1 to 100", "number"],
+        ["Lempar koin", "Flip a coin", "coin"],
+        ["Lempar dadu", "Roll a die", "dice"]
+      ]
+    ],
+    [
+      "Pencarian",
+      "globe",
+      [
+        ["Cari di Google sejarah Mesir", "Search Google for Egyptian history", "search"],
+        ["Cari tutorial kamera di YouTube", "Search YouTube for camera tutorials", "search"],
+        ["Cari di GitHub voice assistant", "Search GitHub for voice assistant", "search"],
+        ["Cari di Wikipedia piramida", "Search Wikipedia for pyramids", "search"],
+        ["Cari di Scholar ekspor vanili", "Search Scholar for vanilla export", "search"],
+        ["Cari di Maps Monas", "Search Maps for Monas", "search"],
+        ["Cari gambar galaksi", "Search images for galaxies", "search"],
+        ["Cek cuaca Jakarta", "Check weather in Jakarta", "weather"],
+        ["Terjemahkan ke Inggris selamat pagi", "Translate good morning to Indonesian", "translate"]
+      ]
+    ],
+    ["Situs", "external-link", sites.map(([name]) => ["Buka " + name, "Open " + name, "link"])],
+    [
+      "Sistem",
+      "activity",
+      [
+        ["Periksa sistem", "System status", "system"],
+        ["Tutup monitor sistem", "Close system monitor", "system"],
+        ["Cek baterai", "Check battery", "battery"],
+        ["Cek koneksi", "Check connection", "network"],
+        ["Resolusi layar", "Screen resolution", "screen"],
+        ["Durasi sesi", "Session duration", "uptime"],
+        ["Layar penuh", "Full screen", "fullscreen"],
+        ["Keluar layar penuh", "Exit full screen", "fullscreen"],
+        ["Aktifkan hemat daya", "Enable power saving", "energy"],
+        ["Matikan hemat daya", "Disable power saving", "energy"]
+      ]
+    ],
+    ["Windows", "monitor", windowsApps.map(([id, en]) => ["Buka " + id, "Open " + en, "app"])]
+  ];
+  var commands = (native2) => groups.filter(([name]) => native2 || name !== "Windows");
+
   // app/commands.js
   function cleanText(s) {
     return String(s).normalize("NFKC").trim().replace(/\s+/g, " ").replace(/[.!?]+$/, "");
@@ -5220,7 +5786,10 @@ dialog:has(#matches) {
     ).replace(
       /^(?:tolong|please|coba|boleh|can you|could you|bisa tolong|bantu(?:in)?(?: aku| saya)?)\s+/i,
       ""
-    ).replace(/\s+(?:dong|please|ya jarvis|jarvis)$/i, "").trim();
+    ).replace(/\s+(?:dong|please|ya jarvis)$/i, "").replace(
+      /^(?!(?:catat|ingat|tanya|ask|hitung|eja|say|note|huruf|take|bilang|count|panggil|call|baca|cari|tambah|katakan|find|spell|ngobrol))(.+?)\s+jarvis$/i,
+      "$1"
+    ).trim();
   }
   var zoneList = [
     ["Jakarta", "Asia/Jakarta", "wib|bandung|pati|semarang|surabaya|pekanbaru|medan|jogja|yogyakarta"],
@@ -5300,6 +5869,8 @@ dialog:has(#matches) {
   }
   function resolve(input) {
     const raw = informal(withoutWake(input)), s = raw.toLowerCase().replace(/^(?:bukain|bukakan|buka(in)? dong|jalankan|akses|nyalain) /, "buka ");
+    const extra = extraIntent(raw, s);
+    if (extra) return extra;
     let m;
     if (m = raw.match(
       /^(?:catat(?:kan)?|tulis catatan|tambah(?:kan)? catatan|simpan catatan|buat catatan|take (?:a )?note(?: about)?|add note|note)[: ,]+(.+)$/i
@@ -5553,7 +6124,7 @@ dialog:has(#matches) {
     constructor(api) {
       Object.assign(this, api);
       this.catalog = commands(this.native);
-      this.data = { name: "Sir", notes: [], tasks: [], aliases: [] };
+      this.data = { name: "Sir", notes: [], tasks: [], aliases: [], memories: [] };
       try {
         Object.assign(this.data, JSON.parse(localStorage.getItem(storeKey) || "{}"));
       } catch {
@@ -5595,6 +6166,7 @@ dialog:has(#matches) {
       const t = this.time, due = t.due();
       if (due.length) {
         this.persist();
+        if ($2("#talk")?.open) $2("#talk").close();
         this.alerts.push(...due);
         const msg = this.alerts.map((a) => a.text).join(" · ");
         const banner = $2("#alarmBanner");
@@ -5648,7 +6220,7 @@ dialog:has(#matches) {
         "square-terminal",
         '<div class="guideSearch"><div class="find">' + icon("list-filter") + '<input id="query" aria-label="Cari perintah" placeholder="Cari di ' + count + ' contoh per bahasa…" autocomplete="off"></div><div class="categories">' + chips.map(
           (name, i) => '<button class="tiny" type="button" data-category="' + i + '" aria-pressed="' + (i === 0) + '">' + escape(name) + "</button>"
-        ).join("") + '</div></div><div class="guideLinks"><button data-view="custom">' + icon("sparkles") + 'Pintasan saya</button><button data-view="time">' + icon("clock-3") + 'Waktu</button><button data-action="settings">' + icon("languages") + (this.english ? "EN" : "ID") + '</button></div><div id="matches"></div><details><summary>Bagaimana cara pakai gestur?</summary><p>Aktifkan HoloDesk dan izinkan kamera. Tahan telapak tangan terbuka sekitar satu detik untuk globe, cubit dengan ibu jari dan telunjuk untuk menggeser panel, atau rentangkan kedua telapak untuk menutup semua panel.</p><p>Aktifkan Tepuk 2× dan berikan izin mikrofon. Tepuk dua kali dengan jarak singkat untuk membangunkan JARVIS atau menutup panel.</p></details><p class="fine">Ketuk contoh untuk mengisi kolom perintah. Sesuaikan isinya, lalu tekan Enter atau kirim. Gunakan ikon bahasa untuk mengubah pengenalan suara.</p>'
+        ).join("") + '</div></div><div class="guideLinks"><button data-view="custom">' + icon("sparkles") + 'Pintasan saya</button><button data-view="time">' + icon("clock-3") + 'Waktu</button><button data-action="settings">' + icon("languages") + (this.english ? "EN" : "ID") + '</button></div><div id="matches"></div><details><summary>Bagaimana cara pakai gestur?</summary><p>Aktifkan HoloDesk dan izinkan kamera. Tahan telapak terbuka untuk globe. Bentuk V untuk monitor sistem. Kepalkan tangan untuk menutup panel depan. Cubit globe untuk memutarnya atau cubit judul panel untuk menggeser. Rentangkan kedua telapak untuk menutup semua panel.</p><p>Aktifkan Tepuk 2× dan berikan izin mikrofon. Tepuk dua kali dengan jarak singkat untuk membangunkan JARVIS atau menutup panel.</p></details><p class="fine">Ketuk contoh untuk mengisi kolom perintah. Sesuaikan isinya, lalu tekan Enter atau kirim. Gunakan ikon bahasa untuk mengubah pengenalan suara.</p>'
       );
       let category = 0;
       const render = () => {
@@ -5715,13 +6287,13 @@ dialog:has(#matches) {
     }
     list(kind) {
       const tasks = kind === "tasks", data2 = this.data[kind];
-      const title = tasks ? "Daftar tugas" : "Catatan";
+      const title = tasks ? "Daftar tugas" : kind === "memories" ? "Ingatan pribadi" : "Catatan";
       this.show(
         title,
         tasks ? "check" : "square-terminal",
-        '<form id="addItem" class="entry row"><input name="value" maxlength="275" placeholder="' + (tasks ? "Tambah tugas…" : "Tulis catatan…") + '" required aria-label="' + title + '"><button type="submit" class="tiny">Tambah</button></form>' + (data2.map(
+        '<form id="addItem" class="entry row"><input name="value" maxlength="275" placeholder="' + (tasks ? "Tambah tugas…" : kind === "memories" ? "Simpan ingatan…" : "Tulis catatan…") + '" required aria-label="' + title + '"><button type="submit" class="tiny">Tambah</button></form>' + (data2.map(
           (v, i) => '<div class="line">' + (tasks ? '<button class="mark ' + (v.done ? "done" : "") + '" data-toggle="' + i + '" aria-label="Ubah status tugas ' + (i + 1) + '" aria-pressed="' + v.done + '">' + icon(v.done ? "check" : "circle") + "</button>" : "") + '<div class="desc"><b class="' + (v.done ? "struck" : "") + '">' + (i + 1) + ". " + escape(v.text) + "</b><small>" + dateTime(v.created) + '</small></div><button class="tiny" data-del="' + kind + '" data-n="' + i + '">Hapus</button></div>'
-        ).join("") || "<p>Daftar masih kosong.</p>") + '<p class="fine">Disimpan di browser ini. Nomor mengikuti urutan pada daftar. Gunakan satu tab agar perubahan tetap sinkron.</p>'
+        ).join("") || "<p>Daftar masih kosong.</p>") + '<p class="fine">Tersimpan di browser ini. Nomor mengikuti urutan daftar. Gunakan satu tab saat mengedit.</p>'
       );
       $2("#addItem").onsubmit = (e) => {
         e.preventDefault();
@@ -6085,6 +6657,1107 @@ dialog:has(#matches) {
     }
   };
 
+  // app/conversation.js
+  var CHAT_MODEL = "openai/gpt-5-mini";
+  var cleanSpeech = (t) => String(t).replace(/[\x60*_#>]/g, "").replace(/https?:\/\/\S+/g, "").trim().slice(0, 700);
+  function readReply(result) {
+    const body2 = result?.message?.content;
+    const raw = typeof body2 === "string" ? body2 : Array.isArray(body2) ? body2.filter((block) => block?.type === "text" || block?.type === "output_text").map((block) => block.text).join("\n") : "";
+    if (!raw.trim()) throw new Error("empty_reply");
+    return raw.trim().slice(0, 1e4);
+  }
+  function providerError(err) {
+    const code = String(err?.error?.code || err?.error || err?.code || err?.message || "");
+    if (/popup_blocked/i.test(code))
+      return "Popup diblokir. Izinkan pop-up untuk situs ini, lalu ketuk Masuk Puter.";
+    if (/cancel|auth_window_closed/i.test(code))
+      return "Login dibatalkan. Pesan masih ada di kolom ketik.";
+    if (/insufficient|payment|quota|limit|credit|usage|429/i.test(code))
+      return "Batas akun atau layanan tercapai. Cek kuota Puter atau coba lagi nanti.";
+    if (/timeout|expired/i.test(code)) return "Waktu tunggu habis. Cek koneksi dan coba lagi.";
+    if (/empty_reply/i.test(code)) return "Jawaban kosong. Coba pertanyaan yang lebih singkat.";
+    if (/auth|login|sign.in|forbidden|401|403/i.test(code))
+      return "Sesi Puter perlu diperbarui. Ketuk Keluar lalu masuk kembali.";
+    return "Gagal menghubungi Puter. Periksa internet atau coba lagi nanti.";
+  }
+  var Conversation = class {
+    constructor(storage, key, save2 = true) {
+      this.store = storage;
+      this.key = key;
+      this.save = save2;
+      this.pairs = [];
+      if (save2)
+        try {
+          const data2 = JSON.parse(storage.getItem(key));
+          if (Array.isArray(data2))
+            this.pairs = data2.filter((o) => typeof o?.q === "string" && typeof o?.a === "string").slice(-15).map(({ q: q2, a }) => ({ q: q2.slice(0, 1600), a: a.slice(0, 1e4) }));
+        } catch {
+        }
+    }
+    messages(question, lang) {
+      const instruction = "You are JARVIS, a concise personal assistant. Give a practical answer in a friendly tone. Prefer plain text suitable for reading aloud. Do not claim to operate the device, inspect files or see live events. You have no tools. " + (lang === "en-GB" ? "Reply in British English" : "Jawab dalam bahasa Indonesia yang natural") + " unless asked otherwise. Use at most 120 words unless the user requests more.";
+      return [
+        { role: "system", content: instruction },
+        ...this.pairs.slice(-5).flatMap(({ q: q2, a }) => [
+          { role: "user", content: q2 },
+          { role: "assistant", content: a.slice(0, 2200) }
+        ]),
+        { role: "user", content: question }
+      ];
+    }
+    persist() {
+      try {
+        if (this.save && this.pairs.length) this.store.setItem(this.key, JSON.stringify(this.pairs));
+        else this.store.removeItem(this.key);
+        return true;
+      } catch {
+        return false;
+      }
+    }
+    append(q2, a) {
+      this.pairs.push({ q: q2, a });
+      this.pairs = this.pairs.slice(-15);
+      return this.persist();
+    }
+    clear() {
+      this.pairs = [];
+      return this.persist();
+    }
+  };
+  function withDeadline(promise, ms = 6e4) {
+    let timer2;
+    return Promise.race([
+      promise,
+      new Promise((_, reject) => {
+        timer2 = setTimeout(() => reject(new Error("timeout")), ms);
+      })
+    ]).finally(() => clearTimeout(timer2));
+  }
+  async function requestAnswer(client, log, q2, lang) {
+    if (!client?.auth.isSignedIn()) throw new Error("login");
+    const answer = await withDeadline(
+      client.ai.chat(log.messages(q2, lang), { model: CHAT_MODEL, normalize: true, max_tokens: 1800 }),
+      9e4
+    );
+    return readReply(answer);
+  }
+  var britishVoice = async (client, text) => {
+    if (!client?.auth.isSignedIn()) throw new Error("login");
+    const audio2 = await withDeadline(
+      client.ai.txt2speech(cleanSpeech(text), {
+        provider: "aws-polly",
+        voice: "Brian",
+        engine: "neural",
+        language: "en-GB",
+        ssml: false
+      }),
+      15e3
+    );
+    if (typeof audio2?.play !== "function") throw new Error("no_audio");
+    return audio2;
+  };
+
+  // app/chat.js
+  var sdk;
+  function loadPuter() {
+    if (window.puter?.auth && window.puter?.ai) return Promise.resolve(window.puter);
+    if (!sdk)
+      sdk = new Promise((resolve2, reject) => {
+        const tag = document.createElement("script");
+        const fail = () => {
+          clearTimeout(timer2);
+          tag.remove();
+          sdk = null;
+          reject(Error("network"));
+        };
+        const timer2 = setTimeout(fail, 18e3);
+        tag.async = true;
+        tag.src = "https://js.puter.com/v2/";
+        tag.onerror = fail;
+        tag.onload = () => {
+          clearTimeout(timer2);
+          if (window.puter?.ai && window.puter?.auth) resolve2(window.puter);
+          else fail();
+        };
+        document.head.append(tag);
+      });
+    return sdk;
+  }
+  var Chat = class {
+    constructor(api) {
+      Object.assign(this, api);
+      const key = "jarvis-v3-chat:" + location.pathname.replace(/index\.html$/, "");
+      let storage;
+      try {
+        storage = localStorage;
+      } catch {
+      }
+      this.log = new Conversation(storage, key, this.prefs.history !== false);
+      this.id = 0;
+      this.busy = false;
+      this.loading = false;
+      this.authVersion = 0;
+      this.el = $2("#talk");
+      this.el.innerHTML = '<div class="box-head">' + icon("messages-square") + '<h2 id="talkTitle">Obrolan AI</h2><button id="eraseChat" class="icon-btn" title="Hapus riwayat" aria-label="Hapus riwayat">' + icon("trash-2") + '</button><button id="hideChat" class="icon-btn" aria-label="Tutup obrolan">' + icon("x") + '</button></div><div class="connectRow"><span id="connectedText"></span><button type="button" id="connectAI" class="tiny">Hubungkan Puter</button></div><div id="privacyRow"><label><input type="checkbox" id="keepHistory"> Simpan riwayat di perangkat</label><label id="neuralLabel" hidden><input type="checkbox" id="useNeural"> Brian · UK</label></div><div id="memoryCheck" hidden><span></span><button id="noErase" class="tiny">Batal</button><button id="doErase" class="tiny">Hapus</button></div><div id="messages" role="log" aria-label="Riwayat obrolan" aria-live="polite"></div><div id="chatStatus" role="status" hidden></div><form id="chatForm"><textarea id="ask" aria-label="Pesan AI" maxlength="1600" rows="1" placeholder="Tulis pesan…" enterkeyhint="send"></textarea><button type="button" class="icon-btn" id="speakQuestion" title="Dikte pesan" aria-label="Dikte pesan">' + icon("mic") + '</button><button id="sendAI" type="submit" aria-label="Kirim pesan AI">' + icon("send-horizontal") + '</button></form><div class="costLine" id="chatFooter"></div>';
+      this.history = $2("#keepHistory");
+      this.history.checked = this.log.save;
+      this.history.onchange = () => {
+        if (this.history.checked) {
+          this.log.save = true;
+          this.prefs.history = true;
+          this.save();
+          if (!this.log.persist()) this.status("Browser tidak bisa menyimpan riwayat.");
+        } else {
+          this.history.checked = true;
+          this.confirmClear(true);
+        }
+      };
+      $2("#useNeural").onchange = (e) => {
+        this.neural = e.target.checked;
+        this.refresh();
+      };
+      $2("#hideChat").onclick = () => this.el.close();
+      $2("#connectAI").onclick = () => this.ready ? this.disconnect() : this.connect();
+      $2("#eraseChat").onclick = () => this.confirmClear(false);
+      $2("#noErase").onclick = () => {
+        $2("#memoryCheck").hidden = true;
+      };
+      $2("#doErase").onclick = () => {
+        this.cancel();
+        this.voice.silence();
+        if (this.forget) {
+          this.log.save = false;
+          this.history.checked = false;
+          this.prefs.history = false;
+          this.save();
+        }
+        const ok = this.log.clear();
+        $2("#memoryCheck").hidden = true;
+        this.render();
+        this.status(ok ? "Riwayat lokal dihapus." : "Penyimpanan browser tidak bisa diakses.");
+      };
+      this.ask = $2("#ask");
+      this.ask.oninput = () => {
+        this.refresh();
+        this.ask.style.height = "auto";
+        this.ask.style.height = Math.min(118, this.ask.scrollHeight) + "px";
+      };
+      this.ask.onkeydown = (e) => {
+        if (e.key === "Enter" && !e.shiftKey && !e.isComposing) {
+          e.preventDefault();
+          if (!this.busy) this.send();
+        }
+      };
+      $2("#chatForm").onsubmit = (e) => {
+        e.preventDefault();
+        if (this.busy) this.cancel();
+        else this.send();
+      };
+      $2("#speakQuestion").onclick = () => this.mic();
+      this.el.addEventListener("close", () => {
+        this.stopMic();
+        this.cancel();
+        if ($2("#alarmBanner").hidden) this.voice.silence();
+        this.authVersion++;
+        this.loading = false;
+        if (this.resumeVoice && !document.hidden) this.voice.voice(true);
+        this.resumeVoice = false;
+      });
+      this.el.addEventListener("click", (e) => {
+        const b = e.target.closest("button");
+        if (!b) return;
+        if (b.dataset.example) {
+          this.ask.value = b.dataset.example;
+          this.ask.oninput();
+          this.ask.focus();
+        }
+        if (b.dataset.listen != null) {
+          if (this.voice.saying) this.voice.silence();
+          else this.read(this.log.pairs[Number(b.dataset.listen)]?.a);
+        }
+      });
+      document.addEventListener("visibilitychange", () => {
+        if (document.hidden) this.stopMic();
+      });
+      window.addEventListener("pagehide", () => {
+        this.cancel();
+        this.stopMic();
+      });
+    }
+    get ready() {
+      return !!this.connected && !!this.client?.auth?.isSignedIn();
+    }
+    get english() {
+      return this.prefs.lang === "en-GB";
+    }
+    status(message = "") {
+      const node = $2("#chatStatus");
+      node.textContent = message;
+      node.hidden = !message;
+    }
+    open(question = "", auto = false) {
+      if (this.native) {
+        this.show(
+          "Obrolan AI",
+          "messages-square",
+          '<p>Untuk mengobrol, buka edisi web JARVIS. Aplikasi Windows tetap menangani perintah perangkat secara lokal.</p><p><a target="_blank" rel="noopener noreferrer" href="https://rizqikeren2609-ui.github.io/J.A.R.V.I.S/">Buka JARVIS Web</a></p>'
+        );
+        return;
+      }
+      if (!this.el.open) {
+        this.resumeVoice = this.voice.active;
+        this.voice.voice(false);
+        this.voice.silence();
+        $2("#memoryCheck").hidden = true;
+        this.status();
+        this.el.showModal();
+      }
+      if (question) this.ask.value = question.slice(0, 1600);
+      this.ask.oninput();
+      this.render();
+      if (auto && this.ready && question) this.send();
+    }
+    refresh() {
+      const ready = this.ready;
+      document.body.classList.toggle("linked", ready);
+      $2("#connectedText").textContent = ready ? "Puter terhubung" : this.loading ? "Menghubungkan…" : this.client ? "Siap untuk login" : "AI belum terhubung";
+      $2("#connectAI").textContent = ready ? "Keluar" : this.loading ? "Mohon tunggu" : this.client ? "Masuk Puter" : "Hubungkan Puter";
+      $2("#connectAI").disabled = this.loading || this.busy;
+      $2("#neuralLabel").hidden = !ready || !this.english;
+      $2("#useNeural").checked = !!this.neural;
+      const send = $2("#sendAI");
+      send.disabled = !this.busy && (!ready || !this.ask.value.trim() || !!this.rec);
+      send.innerHTML = icon(this.busy ? "square" : "send-horizontal");
+      send.setAttribute("aria-label", this.busy ? "Hentikan jawaban" : "Kirim pesan AI");
+      $2("#speakQuestion").disabled = this.busy;
+      $2("#speakQuestion").classList.toggle("recording", !!this.rec);
+      $2("#speakQuestion").innerHTML = icon(this.rec ? "circle-stop" : "mic");
+      $2("#speakQuestion").setAttribute("aria-label", this.rec ? "Hentikan dikte" : "Dikte pesan");
+      $2("#chatFooter").textContent = !ready ? "Login Puter untuk mengirim pesan. Pemakaian mengikuti kuota akun." : this.neural && this.english ? "Teks jawaban dibacakan via Puter dan memakai kuota suara." : "Pesan dan 5 tanya jawab terakhir dikirim ke Puter. Kuota akun berlaku.";
+    }
+    render() {
+      this.refresh();
+      const view = $2("#messages");
+      view.replaceChildren();
+      if (!this.log.pairs.length && !this.busy) {
+        view.innerHTML = '<section class="emptyChat"><div class="starMark">' + icon("sparkles") + "</div><h3>Apa yang mau lo bahas?</h3><p>" + (this.ready ? "Ketik pertanyaan atau gunakan mikrofon untuk mendikte." : "Puter memproses pertanyaan dan hingga 5 tanya jawab terakhir. Login saat lo siap. Perintah perangkat tetap bisa dipakai tanpa login.") + "</p></section>";
+        const example = document.createElement("div");
+        example.className = "ideas";
+        for (const text of this.english ? ["Suggest three short video ideas", "Explain gravity in simple terms"] : ["Buat 3 ide video sejarah", "Jelaskan gravitasi dengan sederhana"]) {
+          const b = document.createElement("button");
+          b.dataset.example = text;
+          b.textContent = text;
+          example.append(b);
+        }
+        view.append(example);
+      }
+      const message = (prompt, text, index) => {
+        const item = document.createElement("article");
+        item.className = prompt ? "me" : "bot";
+        const head = document.createElement("strong");
+        head.textContent = prompt ? "Anda" : "JARVIS";
+        const content = document.createElement("p");
+        content.textContent = text;
+        item.append(head, content);
+        if (!prompt && index !== void 0) {
+          const b = document.createElement("button");
+          b.dataset.listen = index;
+          b.setAttribute("aria-label", "Bacakan jawaban " + (index + 1));
+          b.innerHTML = icon("volume-2");
+          head.append(b);
+        }
+        view.append(item);
+      };
+      this.log.pairs.forEach(({ q: q2, a }, i) => {
+        message(true, q2);
+        message(false, a, i);
+      });
+      if (this.busy) {
+        message(true, this.pending);
+        message(false, "Sedang berpikir…");
+      }
+      view.scrollTop = view.scrollHeight;
+    }
+    async connect() {
+      if (this.loading) return;
+      const id = ++this.authVersion;
+      this.loading = true;
+      this.status();
+      this.refresh();
+      try {
+        if (!this.client) {
+          this.client = await loadPuter();
+          if (id !== this.authVersion) return;
+          if (!this.client.auth.isSignedIn()) {
+            this.status("Ketuk Masuk Puter untuk membuka halaman login.");
+            return;
+          }
+        } else if (!this.client.auth.isSignedIn()) {
+          await this.client.auth.signIn();
+        }
+        if (id !== this.authVersion) return;
+        this.connected = this.client.auth.isSignedIn();
+        this.status(
+          this.ready ? "AI terhubung. Sekarang kirim pertanyaan lo." : "Login belum selesai. Coba lagi."
+        );
+      } catch (e) {
+        if (id === this.authVersion) this.status(providerError(e));
+      } finally {
+        if (id === this.authVersion) {
+          this.loading = false;
+          this.render();
+        }
+      }
+    }
+    disconnect() {
+      this.authVersion++;
+      this.loading = false;
+      this.cancel();
+      this.stopMic();
+      this.voice.silence();
+      this.connected = false;
+      this.neural = false;
+      try {
+        this.client?.auth.signOut();
+      } catch {
+      }
+      this.render();
+      this.status("AI diputus. Gunakan Hapus riwayat untuk membersihkan obrolan lokal.");
+    }
+    cancel() {
+      this.id++;
+      if (this.busy) {
+        this.busy = false;
+        if (!this.ask.value) this.ask.value = this.pending;
+        this.ask.oninput();
+        this.render();
+        this.status("Jawaban dihentikan di aplikasi. Permintaan yang terkirim bisa tetap memakai kuota.");
+      }
+    }
+    async send() {
+      const q2 = this.ask.value.trim();
+      if (!this.ready || !q2 || this.busy || this.rec) {
+        this.refresh();
+        return;
+      }
+      this.voice.silence();
+      const token = ++this.id;
+      this.pending = q2;
+      this.busy = true;
+      this.ask.value = "";
+      this.ask.oninput();
+      this.status();
+      this.render();
+      try {
+        const a = await requestAnswer(this.client, this.log, q2, this.prefs.lang);
+        if (token !== this.id) return;
+        if (!this.log.append(q2, a))
+          this.status("Riwayat hanya tersedia sementara. Penyimpanan browser diblokir.");
+        this.read(a);
+      } catch (e) {
+        if (token === this.id) {
+          this.status(providerError(e));
+          if (!this.ask.value) this.ask.value = q2;
+        }
+      } finally {
+        if (token === this.id) {
+          this.busy = false;
+          this.ask.oninput();
+          this.render();
+        }
+      }
+    }
+    read(answer) {
+      if (!answer) return this.note("Belum ada jawaban AI untuk dibaca.");
+      const text = cleanSpeech(answer);
+      if (!this.prefs.audio)
+        return this.el.open ? this.status("Balasan suara mati. Nyalakan lewat ikon speaker di beranda.") : this.note("Aktifkan balasan suara terlebih dahulu.");
+      if (this.neural && this.english && this.ready) {
+        this.voice.speakOnline(
+          () => britishVoice(this.client, text),
+          text,
+          () => {
+            this.neural = false;
+            this.refresh();
+            this.status("Brian tidak tersedia. Menggunakan suara perangkat.");
+          }
+        );
+      } else this.voice.say(text, text);
+    }
+    confirmClear(forget) {
+      this.forget = forget;
+      $2("#memoryCheck span").textContent = forget ? "Matikan penyimpanan dan hapus riwayat lokal?" : "Hapus semua obrolan di perangkat ini?";
+      $2("#memoryCheck").hidden = false;
+    }
+    stopMic() {
+      const rec = this.rec;
+      this.rec = null;
+      if (rec) {
+        rec.onend = rec.onresult = rec.onerror = null;
+        try {
+          rec.abort();
+        } catch {
+        }
+        this.refresh();
+      }
+    }
+    mic() {
+      if (this.rec) {
+        this.stopMic();
+        this.status();
+        return;
+      }
+      const SR2 = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SR2) return this.status("Browser ini belum mendukung dikte. Coba Chrome atau gunakan teks.");
+      this.voice.silence();
+      const rec = this.rec = new SR2(), initial = this.ask.value;
+      rec.lang = this.prefs.lang;
+      rec.continuous = false;
+      rec.interimResults = true;
+      rec.onresult = (e) => {
+        const r = e.results[0];
+        if (!r) return;
+        this.ask.value = (initial + " " + r[0].transcript).trim().slice(0, 1600);
+        this.ask.oninput();
+        if (r.isFinal) {
+          this.stopMic();
+          this.status("Periksa teksnya, lalu ketuk kirim.");
+        }
+      };
+      rec.onend = () => {
+        this.stopMic();
+        this.status("Dikte selesai. Periksa teks sebelum mengirim.");
+      };
+      rec.onerror = () => {
+        this.stopMic();
+        this.status("Cek izin mikrofon dan koneksi, lalu coba lagi.");
+      };
+      this.status("Mendengarkan…");
+      this.refresh();
+      try {
+        rec.start();
+      } catch {
+        this.stopMic();
+        this.status("Mikrofon belum siap.");
+      }
+    }
+  };
+
+  // app/install.js
+  function setupInstall({ native: native2, show: show2 }) {
+    let pending;
+    const isHosted = !native2 && window.isSecureContext && location.protocol !== "file:";
+    if (isHosted && "serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./sw.js", { scope: "./", updateViaCache: "none" }).catch(() => {
+      });
+    }
+    const synced = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+    window.addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      pending = e;
+      if ($2("#installRequest")) $2("#installRequest").hidden = false;
+    });
+    window.addEventListener("appinstalled", () => {
+      pending = null;
+      if ($2("#installRequest")) {
+        $2("#installRequest").hidden = true;
+        $2("#installStatus").textContent = "JARVIS sudah terpasang.";
+      }
+    });
+    return function install() {
+      if (native2 || !isHosted)
+        return show2(
+          "Instalasi",
+          "download",
+          "<p>Buka alamat HTTPS dari GitHub Pages di Chrome untuk memasang aplikasi web.</p>"
+        );
+      if (synced())
+        return show2(
+          "JARVIS terpasang",
+          "check",
+          "<p>Aplikasi web sedang berjalan di jendela mandiri.</p>"
+        );
+      show2(
+        "Pasang JARVIS",
+        "download",
+        '<p id="installStatus">Gunakan alamat GitHub Pages yang sama agar catatan dan pintasan tetap terbaca di browser ini.</p><button class="action" id="installRequest" ' + (pending ? "" : "hidden") + ">" + icon("download") + ' Instal JARVIS</button><h3>Android · Chrome</h3><p>Ketuk ⋮ di pojok Chrome, pilih <b>Instal dan buat pintasan</b> atau <b>Tambahkan ke layar utama</b>, lalu <b>Instal</b>. Jika hanya ada pilihan pintasan, cek kelengkapan lima berkas paket web.</p><h3>Komputer · Chrome atau Edge</h3><p>Cari ikon instal di bilah alamat atau buka menu aplikasi di browser.</p><p class="fine">Setelah berkas disimpan, tampilan dan perintah teks lokal bisa dipakai tanpa internet. AI, kamera dunia dan layanan daring memerlukan koneksi.</p>'
+      );
+      $2("#installRequest").onclick = async (e) => {
+        if (!pending) return;
+        const req = pending;
+        pending = null;
+        e.currentTarget.hidden = true;
+        try {
+          await req.prompt();
+          const result = await req.userChoice;
+          const line = $2("#installStatus");
+          if (line)
+            line.textContent = result.outcome === "accepted" ? "Instalasi disetujui." : "Instalasi dibatalkan. Kamu bisa mencobanya lewat menu browser.";
+        } catch {
+          if ($2("#installStatus")) $2("#installStatus").textContent = "Gunakan menu instal di browser.";
+        }
+      };
+    };
+  }
+
+  // app/companion.js
+  var Companion = class {
+    constructor(api) {
+      Object.assign(this, api);
+      this.chat = new Chat(api);
+      this.install = setupInstall(api);
+      this.applyTheme();
+      window.speechSynthesis?.addEventListener?.("voiceschanged", () => this.voiceMenu());
+    }
+    applyTheme() {
+      document.body.dataset.theme = this.prefs.theme || "blue";
+      document.body.classList.toggle("calm", !!this.prefs.calm);
+    }
+    voiceMenu() {
+      const menu = $2("#speaker");
+      if (!menu) return;
+      const lang = this.prefs.lang;
+      const voices = this.voice.choices(lang);
+      menu.replaceChildren(
+        new Option(
+          "Otomatis" + (this.voice.choose(lang)?.name && !this.prefs["speaker" + lang] ? " · " + this.voice.choose(lang).name : ""),
+          ""
+        )
+      );
+      for (const voice2 of voices) menu.add(new Option(voice2.name + " · " + voice2.lang, voice2.voiceURI));
+      menu.value = this.prefs["speaker" + lang] || "";
+      if (menu.selectedIndex < 0) menu.selectedIndex = 0;
+      menu.onchange = () => {
+        this.prefs["speaker" + lang] = menu.value;
+        this.save();
+      };
+      $2("#speakerInfo").textContent = lang === "id-ID" ? "Untuk suara British, pilih English (UK)." : "Otomatis mengutamakan suara pria en-GB yang tersedia. Untuk suara Brian, hubungkan Puter di Chat AI.";
+    }
+    settings() {
+      const block = document.createElement("section");
+      block.innerHTML = '<label class="line"><span>Suara perangkat</span><select id="speaker"></select></label><p class="speakerInfo" id="speakerInfo"></p><label class="line">Nada suara<input id="pitchControl" type="range" min="0.70" max="1.30" step="0.05"></label><label class="line">Warna hologram<select id="colors"><option value="blue">Biru</option><option value="purple">Ungu</option><option value="gold">Emas</option></select></label><label class="line">Mode tenang<input id="slowFx" type="checkbox" role="switch"></label>';
+      $2("#lang").closest("label").after(block);
+      $2("#lang").addEventListener("change", () => this.voiceMenu());
+      this.voiceMenu();
+      $2("#colors").value = this.prefs.theme || "blue";
+      $2("#colors").onchange = (e) => this.set("theme", e.target.value);
+      $2("#slowFx").checked = !!this.prefs.calm;
+      $2("#slowFx").onchange = (e) => this.set("calm", e.target.checked);
+      $2("#pitchControl").value = this.prefs.pitch ?? 1;
+      $2("#pitchControl").oninput = (e) => this.set("pitch", Number(e.target.value));
+      const links = document.createElement("div");
+      links.className = "settingLinks";
+      links.innerHTML = '<button data-action="gesturesHelp">' + icon("hand") + 'Gestur</button><button data-action="install">' + icon("download") + 'Instal</button><button data-action="memory">' + icon("brain") + "Ingatan</button>";
+      $2("#boxBody").prepend(links);
+    }
+    set(name, value) {
+      this.prefs[name] = value;
+      this.save();
+      this.applyTheme();
+    }
+    gestureHelp() {
+      this.show(
+        "Panduan gestur",
+        "hand",
+        "<p>Nyalakan HoloDesk dan Gestur. Hadapkan tangan ke kamera dalam cahaya yang cukup. Tahan posisi sampai indikator penuh.</p>" + [
+          ["Telapak terbuka", "Buka globe"],
+          ["Telunjuk dan jari tengah membentuk V", "Monitor sistem"],
+          ["Kepalan selama 1,1 detik", "Tutup panel depan"],
+          ["Rentangkan dua telapak", "Tutup semua panel"],
+          ["Cubit di atas globe lalu geser", "Putar globe"],
+          ["Cubit judul panel lalu geser", "Pindahkan panel di layar lebar"]
+        ].map(([a, b]) => '<div class="line"><span>' + a + "</span><small>" + b + "</small></div>").join("") + '<p class="fine">Cubit dengan ibu jari dan telunjuk. Turunkan tangan sebentar untuk mengulang gestur.</p><button class="action" data-action="startHands">' + icon("scan-face") + "Aktifkan gestur</button>"
+      );
+    }
+    filtered(kind, op, query) {
+      const tasks = kind === "tasks";
+      const results = this.utilities.data[kind].map((item, i) => ({ ...item, num: i + 1 })).filter(
+        (item) => op === "pending" ? !item.done : op === "completed" ? item.done : item.text.toLocaleLowerCase().includes(query.toLocaleLowerCase())
+      );
+      this.show(
+        op === "pending" ? "Tugas belum selesai" : op === "completed" ? "Tugas selesai" : "Hasil pencarian",
+        tasks ? "check" : "list-filter",
+        (query ? "<p>Hasil untuk “" + escape(query) + "”</p>" : "") + (results.map(
+          (it2) => '<div class="line"><span>' + it2.num + ". " + escape(it2.text) + "</span>" + (tasks ? "<small>" + (it2.done ? "Selesai" : "Aktif") + "</small>" : "") + "</div>"
+        ).join("") || "<p>Tidak ada yang cocok.</p>") + '<button class="action" data-action="' + kind + '">' + icon("chevron-right") + "Lihat semua " + (tasks ? "tugas" : "catatan") + "</button>"
+      );
+    }
+    execute(op, v) {
+      const u = this.utilities, d = u.data, t = u.time, say = (id, en = id) => this.announce(id, en, 5600);
+      const todo = d.tasks.filter((item) => !item.done);
+      switch (op) {
+        case "chat":
+          return this.chat.open();
+        case "ask":
+          return this.chat.open(v, true);
+        case "chatClear":
+          this.chat.open();
+          if (!this.native) this.chat.confirmClear(false);
+          return;
+        case "chatOff":
+          this.chat.disconnect();
+          return this.note("Obrolan AI dinonaktifkan.");
+        case "chatRead":
+          return this.chat.read(this.chat.log.pairs.at(-1)?.a);
+        case "quiet":
+          return this.voice.silence();
+        case "british": {
+          this.voice.say("Welcome home, sir. All systems are online.", "", "en-GB");
+          return this.note(
+            this.prefs.audio ? "Contoh suara Inggris dari perangkat." : "Balasan suara sedang dimatikan."
+          );
+        }
+        case "pending":
+        case "completed":
+        case "findTask":
+          return this.filtered("tasks", op, v);
+        case "findNote":
+          return this.filtered("notes", op, v);
+        case "taskCount":
+          return say(todo.length + " tugas tersisa.", todo.length + " tasks left.");
+        case "firstTask":
+          return todo[0] ? say(todo[0].text) : say("Semua tugas beres.", "No tasks left.");
+        case "noteCount":
+          return say("Ada " + d.notes.length + " catatan.", d.notes.length + " notes.");
+        case "exportNotes": {
+          if (!d.notes.length) return this.note("Belum ada catatan.");
+          const a = document.createElement("a");
+          const url = URL.createObjectURL(
+            new Blob([d.notes.map((n, i) => i + 1 + ". " + n.text).join("\n\n")], {
+              type: "text/plain;charset=utf-8"
+            })
+          );
+          a.href = url;
+          a.download = "Catatan-JARVIS.txt";
+          a.textContent = "Unduh TXT";
+          this.note("Catatan siap.", false, 16e3);
+          $2("#note").append(a);
+          if (navigator.userActivation?.isActive) a.click();
+          setTimeout(() => URL.revokeObjectURL(url), 3e4);
+          return;
+        }
+        case "memAdd":
+          d.memories.push({ text: v, created: Date.now() });
+          if (u.persist()) say("Ingatan tersimpan di browser ini.", "I saved this on your device.");
+          return;
+        case "memList":
+          return u.list("memories");
+        case "memDelete":
+          return u.askDelete("memories", v - 1);
+        case "timerExtend": {
+          if (!t.timer) return this.note("Mulai timer dulu.");
+          if (t.timer.end == null) t.timer.left += v;
+          else t.timer.end += v;
+          u.tick();
+          if (u.persist()) say("Sisa waktu " + t.timerText, t.timerText + " remaining.");
+          return;
+        }
+        case "yesterday":
+        case "nextDay":
+        case "later": {
+          const when = /* @__PURE__ */ new Date();
+          if (op === "later") when.setTime(when.getTime() + v);
+          else when.setDate(when.getDate() + (op === "yesterday" ? -1 : v));
+          const fmt = (loc) => when.toLocaleString(
+            loc,
+            op === "later" ? { timeStyle: "short", dateStyle: "medium" } : { dateStyle: "full" }
+          );
+          return say(fmt("id-ID"), fmt("en-GB"));
+        }
+        case "words":
+          return say(v.trim().split(/\s+/u).length + " kata", v.trim().split(/\s+/u).length + " words");
+        case "chars":
+          return say(Array.from(v).length + " karakter", Array.from(v).length + " characters");
+        case "upper":
+          return say(v.toUpperCase());
+        case "lower":
+          return say(v.toLowerCase());
+        case "spell":
+          return say(Array.from(v).join(" · "));
+        case "choose":
+          return say(v[Math.floor(Math.random() * v.length)]);
+        case "theme":
+          this.set("theme", v);
+          return say("Warna hologram diubah.", "Hologram colour changed.");
+        case "motion":
+          this.set("calm", v);
+          return say(v ? "Mode tenang." : "Mode dinamis.", v ? "Calm mode." : "Dynamic mode.");
+        case "gesturesHelp":
+          return this.gestureHelp();
+        case "install":
+          return this.install();
+        case "version":
+          return say("JARVIS HoloDesk V3.0", "Jarvis HoloDesk version three.");
+        case "cameraFlip":
+          return this.flip();
+        case "cycle": {
+          const wins = [...this.board.wins.values()].sort((a, b) => +a.style.zIndex - +b.style.zIndex);
+          if (wins.length < 2) return this.note("Buka setidaknya dua panel.");
+          for (const w of wins) if (w.classList.contains("big")) this.board.maximize(w, false);
+          this.board.raise(wins[0]);
+          wins[0].scrollIntoView({ behavior: "smooth", block: "nearest" });
+          return this.note($2("h2", wins[0]).textContent);
+        }
+        default:
+          return u.execute(op, v);
+      }
+    }
+  };
+
+  // app/core.js
+  var pi = Math.PI;
+  var TAU = pi * 2;
+  var rad = pi / 180;
+  var cos = Math.cos;
+  var sin = Math.sin;
+  function rng(n = 543) {
+    return () => (n = Math.imul(n, 1664525) + 1013904223 >>> 0) / 4294967296;
+  }
+  function instrument(status) {
+    const sky = document.getElementById("stars"), c = document.getElementById("rings"), ctx = c.getContext("2d"), s = sky.getContext("2d");
+    const prefer = matchMedia("(prefers-reduced-motion:reduce)");
+    const rnd = rng(), cloud = Array.from({ length: 850 }, () => [rnd() * TAU, Math.pow(rnd(), 1.7), rnd(), rnd() - 0.5]);
+    const ticks = Array.from({ length: 240 }, () => rnd());
+    let power = 0, last = 0, hover = 0, over = false, csize = 0;
+    const core = document.getElementById("core");
+    core.onpointerenter = () => over = true;
+    core.onpointerleave = () => over = false;
+    function redraw() {
+      const { width: w, height: h } = sky.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2);
+      sky.width = w * d;
+      sky.height = h * d;
+      s.setTransform(d, 0, 0, d, 0, 0);
+      const rand = rng(35);
+      for (let i = 0; i < w * h / 1060; i++) {
+        const x = rand() * w, y = rand() * h, b = rand(), sz = b > 0.95 ? 1.08 : rand() * 0.82;
+        s.fillStyle = "rgba(110,200,255," + (b * 0.53 + 0.04) + ")";
+        s.beginPath();
+        s.arc(x, y, sz, 0, TAU);
+        s.fill();
+        if (b > 0.95) {
+          s.fillStyle = "#1475cf24";
+          s.beginPath();
+          s.arc(x, y, sz * 2.6, 0, TAU);
+          s.fill();
+        }
+      }
+      s.lineWidth = 0.75;
+      s.strokeStyle = "#529ddc42";
+      for (let x = w / 2 % 208; x < w; x += 208)
+        for (let y = h / 2 % 156; y < h; y += 156) {
+          if (y < 82 || y > h - 64) continue;
+          s.beginPath();
+          s.moveTo(x - 3.2, y);
+          s.lineTo(x + 3.2, y);
+          s.moveTo(x, y - 3.2);
+          s.lineTo(x, y + 3.2);
+          s.stroke();
+        }
+      csize = Math.max(400, Math.min(1150, Math.round(c.getBoundingClientRect().width * d)));
+      c.width = c.height = csize;
+      ctx.setTransform(csize / 600, 0, 0, csize / 600, csize / 2, csize / 2);
+    }
+    let obs = new ResizeObserver(redraw);
+    obs.observe(sky);
+    obs.observe(core);
+    redraw();
+    function glow(r, stops, x = 0, y = 0, stretch = 1) {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.scale(1, stretch);
+      const g = ctx.createRadialGradient(0, 0, 0, 0, 0, r);
+      stops.forEach(([p, v]) => g.addColorStop(p, v));
+      ctx.fillStyle = g;
+      ctx.fillRect(-r, -r, 2 * r, 2 * r);
+      ctx.restore();
+    }
+    function arc(r, a, b, color, w = 1) {
+      ctx.beginPath();
+      ctx.arc(0, 0, r, a * rad, b * rad);
+      ctx.strokeStyle = color;
+      ctx.lineWidth = w;
+      ctx.stroke();
+    }
+    function softArc(r, a, b, col, hot, w) {
+      arc(r, a, b, col + "0f", w * 8);
+      arc(r, a, b, col + "20", w * 4.6);
+      arc(r, a, b, col + "50", w * 2.2);
+      arc(r, a, b, hot, w);
+    }
+    function line(r, r2, a, col, w = 1) {
+      const X2 = cos(a * rad), Y = sin(a * rad);
+      ctx.beginPath();
+      ctx.moveTo(r * X2, r * Y);
+      ctx.lineTo(r2 * X2, r2 * Y);
+      ctx.lineWidth = w;
+      ctx.strokeStyle = col;
+      ctx.stroke();
+    }
+    const particles = Array.from({ length: 430 }, (_, i) => {
+      const y = 1 - 2 * (i + 0.5) / 430;
+      return [Math.sqrt(1 - y * y), y, 2.39996323 * i];
+    });
+    function hologram(t, mode) {
+      if (mode.calm || prefer.matches) return;
+      const scale2 = 1 + Math.max(0, power) * 0.075;
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      const tilt = 0.32 * sin(t * 0.37), c2 = cos(tilt), s2 = sin(tilt);
+      const density = mode.low ? 3 : 1;
+      for (let i = 0; i < particles.length; i += density) {
+        const [r, y, a] = particles[i];
+        const angle = a + t * 0.35;
+        const bump = sin(y * 10 + t * 2.15 + a * 0.09) * 3;
+        const x = r * cos(angle), z = r * sin(angle);
+        const depth = z * c2 + y * s2, front = 1 + depth * 0.115;
+        const size = (106 + bump + 6 * sin(t * 1.42 - y * 4)) * scale2 * front;
+        const radius = 0.56 + front * 0.8 + depth * 0.73;
+        ctx.globalAlpha = 0.41 + 0.27 * depth;
+        ctx.fillStyle = i % 18 === 0 ? "#ffb962" : "#43d9ff";
+        ctx.fillRect(x * size, (y * c2 - z * s2) * size, radius, radius);
+      }
+      for (let k = 0; k < 3; k++) {
+        ctx.save();
+        ctx.rotate(t * (k === 1 ? -0.17 : 0.2) + k * 2.094);
+        const long = 139 + 5 * sin(t * 0.76 + k), short = 48 + 14 * sin(t * 0.51 + 2 * k);
+        ctx.beginPath();
+        ctx.ellipse(0, 0, long, short, 0, 0, TAU);
+        ctx.globalAlpha = 0.4;
+        ctx.lineWidth = 0.85;
+        ctx.strokeStyle = k === 1 ? "#dd9656" : "#3cd3ff";
+        ctx.stroke();
+        const angle = t * (mode.active ? 1.42 : 0.71) + k * 2.1;
+        for (let j = 0; j < 16; j++) {
+          const a = angle - j * 0.022;
+          ctx.beginPath();
+          ctx.arc(long * cos(a), short * sin(a), j ? 1.4 : 2.8, 0, TAU);
+          ctx.globalAlpha = (1 - j / 16) * (j ? 0.53 : 1);
+          ctx.fillStyle = k === 1 ? "#ffb555" : "#5fe9ff";
+          ctx.fill();
+        }
+        ctx.restore();
+      }
+      if (mode.saying || mode.active) {
+        const r = t * 0.55 % 1;
+        ctx.globalAlpha = 0.74 * (1 - r);
+        arc(243 + r * 34, 0, 360, "#54e6ff", 1.6);
+      }
+      ctx.restore();
+    }
+    function draw(now) {
+      requestAnimationFrame(draw);
+      const mode = status();
+      if (mode.hidden || document.hidden || now - last < (prefer.matches || mode.calm ? 120 : 1e3 / (mode.low ? 25 : 50)))
+        return;
+      last = now;
+      const t = prefer.matches || mode.calm ? 2 : now * 1e-3;
+      const goal = mode.sleep ? -0.6 : mode.saying ? 0.68 + 0.29 * sin(t * 14) : mode.active ? 0.27 + Math.min(0.93, mode.level * 2.4) : 0;
+      power += 0.14 * (goal - power);
+      hover += 0.08 * ((over ? 0.85 : 0) - hover);
+      const breathe = 1 + sin(t * 1.5) * 0.022 + hover * 0.045 + power * 0.116;
+      ctx.clearRect(-300, -300, 600, 600);
+      ctx.save();
+      ctx.globalAlpha = mode.sleep ? 0.58 : 1;
+      ctx.lineCap = "butt";
+      glow(280, [
+        [0, "#007dff46"],
+        [0.54, "#064ea335"],
+        [0.82, "#049dff0d"],
+        [1, "#0084ff00"]
+      ]);
+      arc(230, 0, 360, "#287fc057", 0.75);
+      arc(219, 0, 360, "#1072ad78", 0.65);
+      for (let i = 0; i < 180; i++) {
+        const major = i % 5 == 0, f = sin(t * 1.4 + i * 0.069);
+        const L = (major ? 12 : 6.3) + Math.max(0, power) * (ticks[i] * 20 + 6);
+        line(
+          211,
+          211 + L,
+          2 * i,
+          major ? "#74daff" : "rgba(52,173,241," + (0.43 + f * 0.23) + ")",
+          major ? 1.65 : 1.15
+        );
+      }
+      for (let j = 0; j < 4; j++) {
+        const deg = j * 90;
+        arc(235, deg - 13, deg + 13, "#3aa3d477", 1.2);
+        line(229, 241, deg, "#56e3ff", 1.5);
+        line(242, 249, deg, "#19beff80", 0.8);
+        for (let k = 0; k < 3; k++) arc(229, deg + 24 + k * 2, deg + 25 + k * 2, "#35cefcaf", 3);
+      }
+      ctx.save();
+      ctx.rotate(t * 0.05);
+      for (let i = 0; i < 4; i++) {
+        let a = i * 90;
+        arc(207, a + 4, a + 86, "#074574", 4);
+        softArc(207, a + 4, a + 24, "#008fff", "#56e7ff", 2.4);
+        arc(207, a + 29, a + 75, "#228bcd", 1.1);
+        arc(207, a + 78, a + 86, "#129fe2", 2.5);
+      }
+      ctx.restore();
+      arc(196, 0, 360, "#092842", 11);
+      arc(201, 0, 360, "#157dbf", 0.9);
+      for (let i = 0; i < 120; i++) arc(196, i * 3, i * 3 + 2.3, i % 15 < 11 ? "#126498" : "#104776", 6.7);
+      ctx.save();
+      ctx.rotate(-t * 0.12);
+      for (let j = 0; j < 6; j++) {
+        const a = j * 60;
+        softArc(196, a, a + 18, "#0087ff", "#25d9ff", 5.5);
+        arc(196, a + 19, a + 23, "#bcfaff", 5.5);
+        for (let i = 0; i < 4; i++) arc(196, a + 25 + i * 2.2, a + 26.2 + i * 2.2, "#0d9ce5", 5);
+      }
+      ctx.restore();
+      arc(188, 0, 360, "#2389c2", 0.7);
+      softArc(182.5, 0, 360, "#007aff", "#40d5ff", 1.7);
+      arc(177, 0, 360, "#1077b6", 1.1);
+      glow(176, [
+        [0, "#0059ad00"],
+        [0.8, "#0170a508"],
+        [0.96, "#009fe01c"],
+        [0.99, "#04beff45"],
+        [1, "#04beff00"]
+      ]);
+      for (let i = 0; i < 144; i++) {
+        const a = i * 2.5 + t * 3;
+        line(
+          169,
+          173 - (i % 6 === 0 ? -1 : 1.7),
+          a,
+          i % 6 === 0 ? "#82ebff" : "#2f97c4a3",
+          i % 6 === 0 ? 1.3 : 0.8
+        );
+      }
+      ctx.save();
+      ctx.rotate(t * 0.13);
+      for (let i = 0; i < 3; i++) {
+        const d = i * 120;
+        arc(160, d - 22, d + 20, "#4dcaed89", 0.85);
+        arc(160, d + 30, d + 73, "#3081be88", 0.85);
+        arc(160, d + 22, d + 28, "#92f7ff", 1.9);
+        for (let j = 0; j < 6; j++) line(156, 162, d + 79 + j * 2, "#20a2f777", 1.1);
+      }
+      ctx.restore();
+      ctx.save();
+      ctx.rotate(-t * 0.205 - 0.15);
+      ctx.lineCap = "round";
+      for (let j = 0; j < 3; j++) {
+        let a = j * 120 - 34;
+        arc(147, a - 7, a + 95, "#fc7c353b", 0.7);
+        softArc(146, a, a + 77, "#ff651b", "#ff853d", 3.9);
+        arc(146, a + 0.4, a + 76, "#ffcd83", 1.1);
+        arc(146, a + 80, a + 83, "#ffa255", 3.4);
+        glow(
+          15,
+          [
+            [0, "#fffbc2"],
+            [0.17, "#ff813d8a"],
+            [1, "#ff710000"]
+          ],
+          146 * cos(a * rad),
+          146 * sin(a * rad)
+        );
+      }
+      ctx.restore();
+      arc(134, 0, 360, "#0c668e90", 0.8);
+      ctx.save();
+      ctx.rotate(t * 0.074);
+      for (let i = 0; i < 72; i++) line(125, 128, i * 5, "#3d92bfc9", 1.3);
+      for (let i = 0; i < 6; i++) {
+        arc(120, 60 * i + 1, 60 * i + 36, "#38baff62", 0.75);
+        arc(119, 60 * i + 1, 60 * i + 6, "#6ddcff9a", 1.5);
+      }
+      ctx.restore();
+      ctx.globalCompositeOperation = "lighter";
+      glow(145, [
+        [0, "#47e4ff"],
+        [0.1, "#00beff"],
+        [0.25, "#0096ffb5"],
+        [0.46, "#006bef63"],
+        [0.78, "#0069ff1a"],
+        [1, "#0069ff00"]
+      ]);
+      for (const [A2, r, U2, V] of cloud) {
+        const a = A2 + t * (0.11 + U2 * 0.16), R = (49 + 83 * r) * (1 + 0.055 * sin(a * 6 + t * 1.3)) * breathe;
+        const x = R * cos(a), y = R * sin(a), m = 0.4 + U2 * 1.25;
+        ctx.fillStyle = "rgba(44,197,255," + (0.24 + 0.18 * sin(t * 2 + A2 * 17) + 0.12 * V) + ")";
+        ctx.fillRect(x, y, m, m);
+      }
+      ctx.save();
+      hologram(t, mode);
+      ctx.scale(breathe, breathe);
+      for (let j = 0; j < 27; j++) {
+        const p = j * 0.235, tm = t * 0.6, r0 = 61 + 11 * sin(p * 2 + tm * 1.3) + 3.4 * cos(p - t * 0.25);
+        ctx.beginPath();
+        for (let i = 0; i <= 150; i++) {
+          const a = TAU * i / 150, k = a + 0.16 * cos(p + tm);
+          const r = r0 + 5.2 * cos(4 * a + tm * 2.6 + p) + 3.8 * sin(7 * a - p + tm * 2) + 2.6 * sin(3 * a - t * 1.42 + 2 * p) + 4.4 * cos(2 * a - t + p * 3) + 1.4 * cos(a * 17 + p + tm * 2);
+          const x = r * cos(k), y = r * sin(k);
+          if (!i) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
+        }
+        ctx.closePath();
+        ctx.strokeStyle = j % 6 == 0 ? "rgba(48,218,255,.47)" : "rgba(10,166,252,.20)";
+        ctx.lineWidth = j % 5 == 0 ? 1.12 : 0.74;
+        ctx.stroke();
+      }
+      for (let j = 0; j < 140; j++) {
+        const a = j * 2.57;
+        const r = 42 + 13 * ticks[j] + power * 13 * (1 + sin(a * rad * 5 + t * 8));
+        line(27, r, a, "rgba(0,135,255," + (0.14 + ticks[j] * 0.16) + ")", 0.9);
+      }
+      glow(88, [
+        [0, "#f9ffff"],
+        [0.18, "#9efeef"],
+        [0.3, "#00e5ff"],
+        [0.55, "#0084f969"],
+        [1, "#0058ff00"]
+      ]);
+      glow(29 + sin(t * 2) * 2, [
+        [0, "#ffffff"],
+        [0.53, "#ffffff"],
+        [0.9, "#22e7ff80"],
+        [1, "#15faff00"]
+      ]);
+      ctx.restore();
+      glow(
+        277,
+        [
+          [0, "#77faffc9"],
+          [0.49, "#0994ff44"],
+          [1, "#25a0ff00"]
+        ],
+        0,
+        0,
+        0.038
+      );
+      for (const x of [-183, 183]) {
+        glow(
+          27,
+          [
+            [0, "#f3feff"],
+            [0.12, "#32ccffac"],
+            [0.5, "#038fff49"],
+            [1, "#047aff00"]
+          ],
+          x,
+          0
+        );
+        glow(
+          60,
+          [
+            [0, "#e8ffffda"],
+            [1, "#00aaff00"]
+          ],
+          x,
+          0,
+          0.045
+        );
+      }
+      ctx.restore();
+    }
+    requestAnimationFrame(draw);
+  }
+
   // app/voice.js
   var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
   var synth = window.speechSynthesis;
@@ -6138,8 +7811,13 @@ dialog:has(#matches) {
       osc.start(t);
       osc.stop(t + 0.23);
     }
-    choose() {
-      const voices = synth?.getVoices() || [], isID = this.prefs.lang === "id-ID";
+    choices(lang = this.prefs.lang) {
+      return (synth?.getVoices() || []).filter((v) => v.lang.toLowerCase().startsWith(lang.slice(0, 2))).sort((a, b) => a.name.localeCompare(b.name));
+    }
+    choose(lang = this.prefs.lang) {
+      const voices = this.choices(lang), isID = lang === "id-ID";
+      const preferred = voices.find((v) => v.voiceURI === this.prefs["speaker" + lang]);
+      if (preferred) return preferred;
       const set = voices.filter(
         (v) => v.lang.replace("_", "-").toLowerCase().startsWith(isID ? "id" : "en")
       );
@@ -6147,20 +7825,58 @@ dialog:has(#matches) {
         (v) => v.lang.toLowerCase().replace("_", "-") === (isID ? "id-id" : "en-gb")
       );
       const male = (v) => /daniel|ryan|george|arthur|thomas|david|guy|rishi|male\b|budi|ardi/i.test(v.name) && !/female/i.test(v.name);
-      return exact.find(male) || exact[0] || set.find(male) || set[0];
+      return exact.find((v) => male(v) && /natural|neural|online/i.test(v.name)) || exact.find(male) || exact[0] || set.find(male) || set[0];
     }
     silence() {
       this.serial++;
+      if (this.remote) {
+        this.remote.onended = this.remote.onerror = null;
+        this.remote.pause();
+        this.remote = null;
+      }
       clearTimeout(this.speechTimer);
       clearTimeout(this.safety);
-      if (this.saying) synth?.cancel();
+      const playing = this.saying;
       this.saying = false;
+      if (playing) synth?.cancel();
       this.inhibit = performance.now() + 320;
       this.cb.update();
       this.resume(360);
     }
-    say(en, id) {
-      const useID = this.prefs.lang === "id-ID";
+    // Pengenalan suara dijeda agar jawaban tidak dikenali sebagai perintah.
+    async speakOnline(createAudio, text, onFallback) {
+      if (!this.prefs.audio) return;
+      this.silence();
+      this.abort();
+      const no = this.serial;
+      this.saying = true;
+      this.cb.update();
+      const finish = () => {
+        if (no !== this.serial) return;
+        this.silence();
+      };
+      const fallback = () => {
+        if (no !== this.serial) return;
+        finish();
+        onFallback();
+        this.say(text, text, "en-GB");
+      };
+      try {
+        const sound = await createAudio();
+        if (no !== this.serial) return;
+        this.remote = sound;
+        sound.onended = finish;
+        sound.onerror = fallback;
+        sound.volume = this.prefs.volume ?? 0.94;
+        sound.playbackRate = this.prefs.rate || 1;
+        this.safety = setTimeout(finish, Math.max(1e4, text.length * 180));
+        await sound.play();
+      } catch {
+        fallback();
+      }
+    }
+    say(en, id, lang = this.prefs.lang) {
+      const useID = lang === "id-ID";
       const sentence = useID ? id : en;
       if (!this.prefs.audio || !synth || !window.SpeechSynthesisUtterance || !sentence) return;
       this.silence();
@@ -6168,11 +7884,11 @@ dialog:has(#matches) {
       this.saying = true;
       this.abort();
       this.cb.update();
-      const voice2 = this.choose(), u = new SpeechSynthesisUtterance(sentence);
+      const voice2 = this.choose(lang), u = new SpeechSynthesisUtterance(sentence);
       u.lang = voice2?.lang || (useID ? "id-ID" : "en-GB");
       if (voice2) u.voice = voice2;
       u.rate = this.prefs.rate || 1.01;
-      u.pitch = 0.89;
+      u.pitch = this.prefs.pitch ?? (useID ? 1 : 0.96);
       u.volume = this.prefs.volume ?? 0.94;
       const done = () => {
         if (no !== this.serial || !this.saying) return;
@@ -6437,6 +8153,19 @@ dialog:has(#matches) {
       });
     return init;
   }
+  function handMode(hands2) {
+    if (hands2.length === 2 && hands2.every((p) => p.open) && Math.abs(hands2[0].mid - hands2[1].mid) > 0.38)
+      return "clear";
+    if (hands2.length !== 1) return "";
+    const hand = hands2[0];
+    if (hand.markV) return "system";
+    if (hand.fist) return "close";
+    if (hand.open) return "globe";
+    return "";
+  }
+  function holdLength(mode) {
+    return { system: 850, close: 1100, clear: 950, globe: 750 }[mode] || 1;
+  }
   var Gesture = class {
     constructor(video2, board2, cb) {
       this.video = video2;
@@ -6488,9 +8217,7 @@ dialog:has(#matches) {
         this.ready = true;
         this.pending = false;
         this.cb.update();
-        this.cb.note(
-          "Tahan satu telapak terbuka untuk globe. Rentangkan dua telapak untuk menutup panel."
-        );
+        this.cb.note("Telapak untuk globe, tanda V untuk sistem, kepalan untuk tutup panel.");
         const step = async () => {
           if (id !== this.n) return;
           if (!document.hidden && this.video.readyState >= 2 && !document.querySelector("dialog[open]")) {
@@ -6542,20 +8269,32 @@ dialog:has(#matches) {
       const now = performance.now(), vw = this.video.videoWidth, vh = this.video.videoHeight;
       const ratio = Math.max(innerWidth / vw, innerHeight / vh), w = vw * ratio, h = vh * ratio;
       const hands2 = all.map((p) => readHand(p, vw, vh));
-      let mode = "";
-      if (hands2.length >= 2 && hands2.every((p) => p.open) && Math.abs(hands2[0].mid - hands2[1].mid) > 0.38)
-        mode = "clear";
-      else if (hands2.length === 1 && hands2[0].open) mode = "globe";
+      const mode = handMode(hands2);
       if (mode !== this.mode) {
         this.mode = mode;
         this.startTime = now;
         this.locked = false;
       }
-      const progress = mode ? Math.min(1, (now - this.startTime) / (mode === "clear" ? 950 : 750)) : 0;
+      const progress = mode ? Math.min(1, (now - this.startTime) / holdLength(mode)) : 0;
+      const info = document.getElementById("handHint");
+      if (info) {
+        info.hidden = !mode || this.locked;
+        if (mode && !this.locked) {
+          info.querySelector("span").textContent = {
+            globe: "Buka globe",
+            clear: "Tutup semua panel",
+            system: "Monitor sistem",
+            close: "Tutup panel depan"
+          }[mode];
+          info.style.setProperty("--hold", progress * 100 + "%");
+        }
+      }
       if (mode && !this.locked && progress >= 1 && now > (this.next || 0)) {
         this.locked = true;
         this.next = now + 1500;
         if (mode === "globe" && !this.board.has("globe")) this.cb.globe();
+        if (mode === "system") this.cb.system();
+        if (mode === "close" && this.board.size) this.cb.close();
         if (mode === "clear" && this.board.size) this.cb.clear();
       }
       this.pointers.forEach((node, i) => {
@@ -6567,7 +8306,7 @@ dialog:has(#matches) {
           node.drag = null;
           return;
         }
-        const nx = clamp3((0.5 - p.x) * w + innerWidth / 2, 3, innerWidth - 3);
+        const nx = clamp3((this.cb.back() ? p.x - 0.5 : 0.5 - p.x) * w + innerWidth / 2, 3, innerWidth - 3);
         const ny = clamp3((p.y - 0.5) * h + innerHeight / 2, 3, innerHeight - 3);
         if (!node.pt) node.pt = { x: nx, y: ny };
         let { x, y } = node.pt;
@@ -6576,6 +8315,12 @@ dialog:has(#matches) {
         node.pt = { x, y };
         node.style.transform = "translate(" + x + "px," + y + "px) translate(-50%,-50%)";
         node.style.setProperty("--arc", progress * 360 + "deg");
+        if (mode) {
+          node.held = false;
+          node.drag = null;
+          node.classList.remove("grip");
+          return;
+        }
         if (!node.held && p.pinch < 0.33) {
           node.held = true;
           const under = document.elementFromPoint(x, y);
@@ -6583,7 +8328,15 @@ dialog:has(#matches) {
           if (button && button.closest("#dock,.deskTools,.winHead") && !button.disabled) button.click();
           else {
             const win = under?.closest(".win");
-            if (win) node.drag = this.board.drag(win, x, y);
+            if (win && win.planet && under.matches("canvas")) {
+              this.board.raise(win);
+              let oldX = x, oldY = y;
+              node.drag = (xx, yy) => {
+                win.planet.turn(xx - oldX, yy - oldY);
+                oldX = xx;
+                oldY = yy;
+              };
+            } else if (win) node.drag = this.board.drag(win, x, y);
           }
         } else if (p.pinch > 0.57) {
           node.held = false;
@@ -6629,12 +8382,19 @@ dialog:has(#matches) {
   var asking = false;
   var timer = 0;
   var busy = false;
+  var facing = "user";
   var board = new Board(update, note, native);
   var voice = new Voice(
     { run, update, note, partial: (t) => note("“" + t + "”", false, 2300), clapped },
     prefs
   );
   var gest = new Gesture(video, board, {
+    back: () => video.classList.contains("rear"),
+    system: () => {
+      board.system();
+      voice.ping();
+    },
+    close: () => utilities.execute("closeLast"),
     update,
     note,
     globe: () => {
@@ -6660,6 +8420,19 @@ dialog:has(#matches) {
     announce,
     action,
     pc
+  });
+  var companion = new Companion({
+    native,
+    board,
+    utilities,
+    prefs,
+    save,
+    voice,
+    notify: note,
+    note,
+    show,
+    announce,
+    flip
   });
   var p2 = (n) => String(n).padStart(2, "0");
   function clock() {
@@ -6707,6 +8480,9 @@ dialog:has(#matches) {
     $2(".deskTools").hidden = !work;
     board.el.hidden = !board.size;
     video.hidden = !cam;
+    $2("#switchCam").hidden = !cam;
+    document.body.classList.toggle("speaking", voice.saying);
+    document.body.classList.toggle("hearing", voice.listening);
     $2('[data-action="arrange"]').hidden = board.size < 1;
     $2('[data-action="clear"]').hidden = !board.size;
     $2('[data-action="clear"]').style.marginLeft = board.size ? "0" : "auto";
@@ -6760,7 +8536,21 @@ dialog:has(#matches) {
     update();
     board.layout();
   }
-  async function camera(on2 = true, auto = prefs.auto) {
+  async function flip() {
+    if (!stream) return note("Aktifkan HoloDesk lebih dahulu.");
+    const enabled = gest.ready || gest.pending;
+    const previous = facing;
+    const want = video.classList.contains("rear") ? "user" : "environment";
+    stopCamera();
+    facing = want;
+    const media = await camera(true, enabled, true);
+    if (media === false && !stream && !asking) {
+      facing = previous;
+      if (await camera(true, enabled))
+        note("Kamera lain tidak tersedia. Kamera awal aktif kembali.", true);
+    }
+  }
+  async function camera(on2 = true, auto = prefs.auto, strict = false) {
     if (!on2) {
       stopCamera();
       note("Kamera dan gestur nonaktif.");
@@ -6777,7 +8567,7 @@ dialog:has(#matches) {
     try {
       const media = await navigator.mediaDevices.getUserMedia({
         video: {
-          facingMode: "user",
+          facingMode: strict ? { exact: facing } : { ideal: facing },
           width: { ideal: 1280 },
           height: { ideal: 720 },
           frameRate: { ideal: 30 }
@@ -6790,6 +8580,8 @@ dialog:has(#matches) {
       }
       stream = media;
       asking = false;
+      const actual = media.getVideoTracks()[0]?.getSettings?.().facingMode || facing;
+      video.classList.toggle("rear", actual === "environment");
       video.srcObject = media;
       video.muted = true;
       update();
@@ -6804,6 +8596,7 @@ dialog:has(#matches) {
       announce("HoloDesk aktif.", "HoloDesk online.");
       board.layout();
       if (auto) gest.start();
+      return true;
     } catch (e) {
       if (req !== cameraReq) return;
       stopCamera();
@@ -6812,6 +8605,7 @@ dialog:has(#matches) {
         true,
         7100
       );
+      return false;
     }
   }
   function hands(on2) {
@@ -6840,7 +8634,7 @@ dialog:has(#matches) {
     update();
   }
   function clapped() {
-    if (box.open) return;
+    if (box.open || $2("#talk").open) return;
     if (sleeping || !board.size) {
       welcome(true);
       if (native) pc("focus").catch(() => {
@@ -6961,6 +8755,7 @@ dialog:has(#matches) {
         voice.resume(300);
       }
     };
+    companion.settings();
     $2("#sensitivity").onchange = (e) => {
       prefs.sensitivity = Number(e.target.value);
       voice.node?.port.postMessage(prefs.sensitivity);
@@ -6985,7 +8780,7 @@ dialog:has(#matches) {
     if (!r.ok) throw Error();
   }
   async function run(text, spoken = false) {
-    if (!text.trim()) return;
+    if (!text.trim() || $2("#talk").open) return;
     if (box.open && spoken) {
       if (/^(?:tutup(?: menu)?|kembali|close(?: menu)?|back|cancel|batal)[.?!]?$/i.test(text)) {
         box.close();
@@ -7068,7 +8863,20 @@ dialog:has(#matches) {
       case "thanks":
         return announce("Sama-sama, Sir.", "Any time, sir.");
       default:
-        return utilities.execute(what, value);
+        if (what === "unknown") {
+          if (native) return utilities.execute(what, value);
+          note("Perintah belum dikenali.", false, 7600);
+          const b = document.createElement("button");
+          b.className = "askInstead";
+          b.textContent = "Tanya AI";
+          b.onclick = () => {
+            note("");
+            companion.chat.open(text);
+          };
+          noteBox.append(b);
+          return;
+        }
+        return companion.execute(what, value);
     }
   }
   function action(act) {
@@ -7094,6 +8902,21 @@ dialog:has(#matches) {
       update();
     }
     switch (act) {
+      case "chat":
+        return companion.chat.open();
+      case "install":
+        return companion.install();
+      case "gesturesHelp":
+        return companion.gestureHelp();
+      case "memory":
+        return utilities.list("memories");
+      case "notes":
+      case "tasks":
+        return utilities.list(act);
+      case "startHands":
+        return hands(true);
+      case "flip":
+        return flip();
       case "home":
         home();
         break;
@@ -7181,7 +9004,7 @@ dialog:has(#matches) {
     run(text);
   };
   document.addEventListener("keydown", (e) => {
-    if (e.repeat || box.open || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.repeat || box.open || $2("#talk").open || e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.key === "Escape") {
       if (document.activeElement === cmd) {
         cmd.blur();
@@ -7231,7 +9054,7 @@ dialog:has(#matches) {
         }
       } catch {
       } finally {
-        busy = false;
+        busy = false, facing = "user";
       }
     }
     check();
@@ -7243,7 +9066,9 @@ dialog:has(#matches) {
     level: voice.level,
     hidden: !!stream || !!board.size,
     sleep: sleeping,
-    low: prefs.energy
+    low: prefs.energy,
+    calm: prefs.calm,
+    thinking: companion.chat.busy
   }));
   update();
 })();
