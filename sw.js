@@ -1,7 +1,7 @@
 // Cache per direktori. Jangan menyimpan panggilan AI, rekaman, atau respons API.
 const root = new URL(self.registration.scope);
 const prefix = 'jarvis-shell-' + encodeURIComponent(root.pathname) + '-';
-const cacheName = prefix + '3.2.0';
+const cacheName = prefix + '3.3.0';
 const modular = false;
 const files = ['index.html', 'manifest.webmanifest', 'jarvis-192.png', 'jarvis-512.png'];
 if (modular)
@@ -30,6 +30,8 @@ if (modular)
       'commands',
       'install',
       'conversation',
+      'chat-memory',
+      'chat-panels',
       'extra',
       'numbers',
       'catalog',
